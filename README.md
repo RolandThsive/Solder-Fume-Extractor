@@ -44,11 +44,20 @@ An **Arctic P14 Pro** PWM fan pulls fumes through a **carbon filter**. Fan speed
 
 <div align="center">
 
-| Fume Extractor Assembly | Stand Assembly — Concept 1 |
-| :---: | :---: |
-| <img src="CAD/GLTFs/Full%20Assembly/Model%20Viewer%20-%20SolderFumeExtractor_FullAssembly/SolderFumeExtractor_FullAssembly_Compressed.png" width="300"/> | <img src="CAD/GLTFs/SFE_Stand_Concept1/Model%20Viewer%20-%20SFE_Stand_Concept1/SFE_Stand_Concep1.png" width="300"/> |
+| The real thing |  |  |
+| :---: | :---: | :---: |
+| <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/IMG_20260515_195002534_HDR.jpg" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/Screenshot_20261025-032235.png" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/Screenshot_20261025-032417.png" width="260"/> |
+| <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/Screenshot_20261025-032223.png" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/Screenshot_20261025-032428.png" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/IMG_20251010_112719320.jpg" width="260"/> |
 
-*Want to spin these around? The blog post has interactive 3D viewers for each of them.*
+| Full Assembly | Printed Parts | Stand — Concept 1 |
+| :---: | :---: | :---: |
+| <img src="Pictures/Showcasing/01_cover.png" width="260"/> | <img src="Pictures/Showcasing/02_parts_overview.png" width="260"/> | <img src="Pictures/Showcasing/08_stand_concept1.png" width="260"/> |
+
+| Main Body | Filter Cover | Back Plate |
+| :---: | :---: | :---: |
+| <img src="Pictures/Showcasing/03_main_body.png" width="260"/> | <img src="Pictures/Showcasing/04_back_cover.png" width="260"/> | <img src="Pictures/Showcasing/05_back_plate.png" width="260"/> |
+
+*Want to spin these around? The blog post has interactive 3D viewers.*
 
 </div>
 
@@ -113,6 +122,7 @@ Solder-Fume-Extractor/
 │   ├── GLTFs/                   # Web-ready 3D models + model-viewer pages
 │   └── Arctic Fans CAD/         # Fan reference models
 ├── Documentations/              # Potentiometer datasheet, DC jack drawings
+├── Pictures/                    # Real photos + renders
 ├── Program/
 │   └── Solder_fume_extrator_speedController/   # Arduino sketch
 ├── LICENSE.txt
