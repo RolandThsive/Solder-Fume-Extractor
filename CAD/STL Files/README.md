@@ -8,7 +8,7 @@ From the files in this folder to a finished extractor on its stand: what to prin
 
 ## What to print
 
-The extractor was printed in PETG on a Bambu Lab A1 mini, with 0.2 mm layers and a 0.4 mm nozzle.
+The extractor was printed in PETG on a Bambu Lab A1 mini, with 0.2 mm layers and a 0.4 mm nozzle. The big parts of the stand were printed on a Bambu Lab A2L.
 
 - **Bambu Studio:** open the [3MF files](Solder%20Fume%20Extractor/Bambu%203MF%20files). They already have the settings, supports and pauses.
 - **Any other slicer:** use the STLs. They already lie the right way on the bed, so don't turn them. The pause heights depend on it.
@@ -42,7 +42,8 @@ That's about 590 g of PETG, plus supports. For the main body, support from the b
 | Print_Helper_M4_Nut | 5 | 12 x 12 x 0.2 mm | No | | [STL](Stand/Print_Helper_M4_Nut.stl) |
 
 > [!IMPORTANT]
-> `Stand_Base`, `Stand_Bottom_Plate` and `U_Bracket` are too big for a 180 mm bed like the A1 mini's. They fit on a 256 mm bed, such as the Bambu Lab A1 or P1S.
+> - `Stand_Base`, `Stand_Bottom_Plate` and `U_Bracket` are too big for a 180 mm bed like the A1 mini's. They were printed on an A2L, and they also fit on a 256 mm bed, such as the Bambu Lab A1 or P1S.
+> - Print the `Bearing_Holder` with a **25 mm outer brim**. It then takes up 150 x 150 mm on the bed.
 
 > [!NOTE]
 > The stand is being test-printed now, and its tested settings will be added here. Until then, the extractor's settings are a good place to start.
@@ -60,13 +61,14 @@ Most of the nuts and all of the magnets end up inside the plastic. The print sto
 | Main_Body | **5.4 mm** | Drop in 30 magnets, 4 x 4 mm |
 | Main_Body | **45.2 mm** | Drop in 14 M3 nuts, with an `M3_Nut_Mask` on top of each |
 | Filter_Cover | **2.6 mm** | Drop in 30 magnets, 4 x 1.5 mm |
-| Electronics_Housing | **45.8 mm** | Print this one layer in black. It shows through the signature |
+| Electronics_Housing | **46.0 mm** | Colour the spot under the signature with a black marker. It shows through the letters |
 | Stand_Base | **23.2 mm** | Drop in 20 M3 nuts. The `M3_Nut_Mask` fits here too |
 | Bearing_Holder | **13.8 mm** | Drop in 5 M4 lock nuts, with a `Print_Helper_M4_Nut` on top of each |
 | Bearing_Holder | **38.4 mm** | Drop in 6 M3 nuts, with a `Print_Helper_M3_Nut` on top of each |
 
 These heights are for 0.2 mm layers, and each one is the first layer printed **after** the pause. In Bambu Studio, slice the part, drag the layer slider to that height, right-click the **+** and choose **Add Pause**.
 
+- **Electronics housing:** the 3MF pauses one layer earlier, at 45.8 mm. Move that pause up to 46.0 mm, or the next layer covers the ink.
 - **Print the discs first.** You need them during the pauses. Dab each print helper with a little B7000 glue just before you seat it.
 - **Lay everything out before you start**, so the print doesn't cool down while it waits.
 - **Nothing may stick out.** Anything above the last printed layer will hit the nozzle.
