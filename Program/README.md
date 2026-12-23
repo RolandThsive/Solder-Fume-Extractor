@@ -22,7 +22,7 @@ Turn the dial, and a small ESP32 board sets the fan speed. That's all the electr
 | 1 | Seeed Studio XIAO ESP32C3 | Reads the dial and controls the fan | [Seeed Studio](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html) |
 | 1 | Buck converter, 12 V to 5 V | Powers the XIAO | |
 | 1 | Bourns 3590S-2-102L potentiometer | The speed dial: 10 turns, 1 kΩ | [Datasheet](../Documentations/Potentiometer%203590S-2-102L.pdf) |
-| 1 | Toggle switch, ON-OFF-ON | RS PRO 206-6998, with screw terminals. A plain ON-OFF switch works too | [RS](https://uk.rs-online.com/web/p/products/2066998) |
+| 1 | Toggle switch, ON-OFF-ON | RS PRO 206-6998 (Distrelec 304-18-536), with screw terminals. A plain ON-OFF switch works too | [Datasheet](../Documentations/Power%20Switch%20RS%20PRO%20206-6998.pdf) |
 | 1 | DC jack, panel mount | 5.5 x 2.5 mm | [Drawing](../Documentations/dc_jack_5d5_2d5.jpg) |
 | 1 | Panel LED, 12 mm, yellow | The 10-24 V kind, so it needs no resistor | |
 | 1 | 12 V DC adapter | 1 A or more, 5.5 x 2.5 mm plug, centre positive | |

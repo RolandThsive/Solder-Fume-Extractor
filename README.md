@@ -163,7 +163,7 @@ All screws and nuts are stainless steel 304.
 | **1x** | Seeed Studio XIAO ESP32C3 board | [Seeed Studio](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html) |
 | **1x** | Buck converter, 12 V to 5 V, for the XIAO | |
 | **1x** | Multi-turn precision potentiometer *(Bourns 3590S-2-102L, 1 kΩ)* | [Datasheet](Documentations/Potentiometer%203590S-2-102L.pdf) |
-| **1x** | Power switch, ON-OFF-ON toggle *(RS PRO 206-6998, a plain ON-OFF one works too)* | [RS](https://uk.rs-online.com/web/p/products/2066998) |
+| **1x** | Power switch, ON-OFF-ON toggle *(RS PRO 206-6998, Distrelec 304-18-536; a plain ON-OFF one works too)* | [Datasheet](Documentations/Power%20Switch%20RS%20PRO%20206-6998.pdf) |
 | **1x** | DC barrel jack, 5.5 x 2.5 mm | [Drawing](Documentations/dc_jack_5d5_2d5.jpg) |
 | **1x** | 12 mm panel LED, yellow, 10-24 V | |
 | **1x** | 12 V DC adapter, 1 A or more, 5.5 x 2.5 mm plug | |
@@ -217,7 +217,7 @@ Solder-Fume-Extractor/
 │   ├── Hardware CrossSections/        # Every joint cut open and labelled
 │   ├── Real Pictures/                 # Photos: Solder Fume Extractor/, Stand/
 │   └── Legacy Stuff/                  # Older renders
-├── Documentations/                    # Potentiometer datasheet, DC jack drawing
+├── Documentations/                    # Datasheets for the potentiometer and the switch, DC jack drawing
 ├── Program/
 │   ├── README.md                      # Electronics and programming: parts, wiring, loading the sketch
 │   ├── Wiring_Diagram.png
