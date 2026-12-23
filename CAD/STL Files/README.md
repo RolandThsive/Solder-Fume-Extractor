@@ -1,0 +1,123 @@
+# Printing and Assembly
+
+From the files in this folder to a finished extractor on its stand: what to print, where to pause, and how it all goes together.
+
+[Back to the main README](../../README.md) · [Parts and hardware list](../../README.md#bill-of-materials-bom) · [Electronics and programming](../../Program/README.md)
+
+---
+
+## What to print
+
+The extractor was printed in PETG on a Bambu Lab A1 mini, with 0.2 mm layers and a 0.4 mm nozzle.
+
+- **Bambu Studio:** open the [3MF files](Solder%20Fume%20Extractor/Bambu%203MF%20files). They already have the settings, supports and pauses.
+- **Any other slicer:** use the STLs. They already lie the right way on the bed, so don't turn them. The pause heights depend on it.
+
+### Solder fume extractor
+
+| Part | Qty | Size on the bed | Walls, infill | Supports | Weight | Files |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Main_Body | 1 | 171 x 151 x 47 mm | 3, 100 % | Yes | 365 g | [STL](Solder%20Fume%20Extractor/Main_Body.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Main_Body.3mf) |
+| Filter_Cover | 1 | 171 x 151 x 5 mm | 3, 100 % | No | 43 g | [STL](Solder%20Fume%20Extractor/Filter_Cover.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Filter_Cover.3mf) |
+| Back_Plate | 1 | 173 x 151 x 6 mm | 3, 100 % | No | 88 g | [STL](Solder%20Fume%20Extractor/Back_Plate.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Back_Plate.3mf) |
+| Electronics_Housing | 1 | 160 x 40 x 47 mm | 3, 100 % | Yes | 88 g | [STL](Solder%20Fume%20Extractor/Electronics_Housing.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Electronics_Housing.3mf) |
+| Pot_Knob | 1 | 24 x 24 x 18 mm | 2, 15 % | No | under 9 g | [STL](Solder%20Fume%20Extractor/Pot_Knob.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Pot_Knob.3mf) |
+| M3_Nut_Mask | 14 | 6 x 5 x 0.2 mm | one layer | No | | [STL](Solder%20Fume%20Extractor/M3_Nut_Mask.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/M3_Nut_Mask.3mf) |
+
+That's about 590 g of PETG, plus supports. For the main body, support from the bed only and keep it off the rim, where the magnet pockets are.
+
+### Stand
+
+| Part | Qty | Size on the bed | Supports | Weight, if solid | File |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Stand_Base | 1 | 240 x 120 x 25 mm | No | 208 g | [STL](Stand/Stand_Base.stl) |
+| Stand_Bottom_Plate | 1 | 240 x 120 x 2.4 mm | No | 86 g | [STL](Stand/Stand_Bottom_Plate.stl) |
+| U_Bracket | 1 | 195 x 181 x 40 mm | No | 258 g | [STL](Stand/U_Bracket.stl) |
+| Bearing_Holder | 1 | 100 x 100 x 40 mm | No | 284 g | [STL](Stand/Bearing_Holder.stl) |
+| Bearing_Shaft | 1 | 33 x 33 x 16 mm | No | 11 g | [STL](Stand/Bearing_Shaft.stl) |
+| Bearing_Stopper | 1 | 33 x 33 x 4 mm | No | 4 g | [STL](Stand/Bearing_Stopper.stl) |
+| Bearing_Top_Plate | 1 | 80 x 80 x 3 mm | No | 14 g | [STL](Stand/Bearing_Top_Plate.stl) |
+| Side_Knob | 2 | 35 x 35 x 20 mm | No | 19 g each | [STL](Stand/Side_Knob.stl) |
+| Print_Helper_M3_Nut | 6 | 10 x 10 x 0.2 mm | No | | [STL](Stand/Print_Helper_M3_Nut.stl) |
+| Print_Helper_M4_Nut | 5 | 12 x 12 x 0.2 mm | No | | [STL](Stand/Print_Helper_M4_Nut.stl) |
+
+> [!IMPORTANT]
+> `Stand_Base`, `Stand_Bottom_Plate` and `U_Bracket` are too big for a 180 mm bed like the A1 mini's. They fit on a 256 mm bed, such as the Bambu Lab A1 or P1S.
+
+> [!NOTE]
+> The stand is being test-printed now, and its tested settings will be added here. Until then, the extractor's settings are a good place to start.
+
+---
+
+## Pauses
+
+Most of the nuts and all of the magnets end up inside the plastic. The print stops, you drop them in, and it carries on over them.
+
+<img src="Print_Pauses.png" alt="Seven cuts through the parts, one for each pause, showing what is already printed, what goes into the pocket and what is printed after it. The heights and pieces are listed in the table below." width="100%"/>
+
+| Part | Pause at | What to do |
+| :--- | :---: | :--- |
+| Main_Body | **5.4 mm** | Drop in 30 magnets, 4 x 4 mm |
+| Main_Body | **45.2 mm** | Drop in 14 M3 nuts, with an `M3_Nut_Mask` on top of each |
+| Filter_Cover | **2.6 mm** | Drop in 30 magnets, 4 x 1.5 mm |
+| Electronics_Housing | **45.8 mm** | Print this one layer in black. It shows through the signature |
+| Stand_Base | **23.2 mm** | Drop in 20 M3 nuts. The `M3_Nut_Mask` fits here too |
+| Bearing_Holder | **13.8 mm** | Drop in 5 M4 lock nuts, with a `Print_Helper_M4_Nut` on top of each |
+| Bearing_Holder | **38.4 mm** | Drop in 6 M3 nuts, with a `Print_Helper_M3_Nut` on top of each |
+
+These heights are for 0.2 mm layers, and each one is the first layer printed **after** the pause. In Bambu Studio, slice the part, drag the layer slider to that height, right-click the **+** and choose **Add Pause**.
+
+- **Print the discs first.** You need them during the pauses. Dab each print helper with a little B7000 glue just before you seat it.
+- **Lay everything out before you start**, so the print doesn't cool down while it waits.
+- **Nothing may stick out.** Anything above the last printed layer will hit the nozzle.
+
+> [!WARNING]
+> **Check the magnets' polarity before every single one.** Both parts print with their magnet side on the bed, so if the main body's magnets have north facing down, the cover's need south facing down. Tip: while the magnets are still in one stack, mark the same end of each with a pen.
+
+---
+
+## Putting it together
+
+You need 2, 2.5 and 3 mm Allen keys, a soldering iron for the electronics, and super glue for the two M8 washers.
+
+### 1. Electronics housing
+
+1. Fit the dial, switch, LED and DC jack, tighten their nuts, and push the knob onto the dial.
+2. Wire everything as shown in [Electronics and programming](../../Program/README.md), and test it before you close it up.
+
+### 2. Extractor
+
+1. Push the two **M8 nuts** into their pockets from inside the main body. Do this first, because the fan covers them.
+2. Super-glue an **M8 washer** around the hole on each side.
+3. Slide the fan in from the back, turned so that it blows out of the back, and feed its cable through the round hole into the electronics housing. Fix it with its four screws from the filter side.
+4. Screw on the electronics housing with eight **M3 x 8** Allen screws. They bite straight into the plastic, so stop when they're snug.
+5. Screw on the back plate with fourteen **M3 x 10** Allen screws.
+6. Drop in the carbon filter and let the cover snap on.
+
+| Electronics housing | Back plate | Filter cover |
+| :---: | :---: | :---: |
+| <img src="../../Pictures/Hardware%20CrossSections/Electronics_Panel_Screw.png" width="290" alt="Cut through an electronics housing screw"/> | <img src="../../Pictures/Hardware%20CrossSections/Back_Plate_Screw.png" width="290" alt="Cut through a back plate screw and its embedded nut"/> | <img src="../../Pictures/Hardware%20CrossSections/Filter_Cover_Magnets.png" width="290" alt="Cut through a pair of magnets in the main body and the filter cover"/> |
+
+### 3. Stand
+
+1. Bolt the bearing holder to the base with five **M4 x 20** Allen screws, from underneath.
+2. Close the base with the bottom plate and twenty **M3 x 8** countersunk screws.
+3. Build the swivel as one stack, **before** it goes into the holder. Press four **M3 nuts** into the stopper, then stack from top to bottom: U bracket, shaft (wide end up), top plate (countersinks up), bearing, stopper (nuts down). Tighten the four **M3 x 25** Allen screws through the bracket. The top plate stays loose for now.
+4. Lower the bearing into the holder and screw down the top plate with six **M3 x 8** countersunk screws. Turn the bracket to get at each one.
+
+| Base to bearing holder | Swivel joint | Top plate |
+| :---: | :---: | :---: |
+| <img src="../../Pictures/Hardware%20CrossSections/Base_to_Bearing_Holder_Bolt.png" width="290" alt="Cut through a base screw and its embedded lock nut"/> | <img src="../../Pictures/Hardware%20CrossSections/Swivel_Joint.png" width="290" alt="Cut through the middle of the stand: bracket, shaft, top plate, bearing and stopper"/> | <img src="../../Pictures/Hardware%20CrossSections/Bearing_Top_Plate_Screw.png" width="290" alt="Cut through a top plate screw and its embedded nut"/> |
+
+> [!IMPORTANT]
+> The stopper sits below the bearing. Once the bearing is in the holder, you can't reach it any more, so do step 3 before step 4.
+
+### 4. Extractor on the stand
+
+1. Push an **M8 x 30** hex bolt into each side knob. The knob grips the bolt's head.
+2. Hold the extractor between the arms and screw in a knob from each side. The bolt goes through the bracket and the washer into the M8 nut.
+3. Set the tilt you like and tighten both knobs.
+
+| Side knob | Finished |
+| :---: | :---: |
+| <img src="../../Pictures/Hardware%20CrossSections/Side_Knob_Bolt.png" width="400" alt="Cut through a side knob, its bolt, the bracket, the washer and the nut"/> | <img src="../../Pictures/Solder_Fume_Extractor_on_Stand_Square.png" width="330" alt="The finished extractor on its stand"/> |

@@ -3,7 +3,7 @@
 # The Solder Fume Extractor
 ### *A quiet, repairable fume extractor for the solder bench — built to last, not to be replaced*
 
-<img src="https://RolandThsive.github.io/Assets/PagesAndPosts_Assets/FeaturedImages/3855833578594226507.jpg" alt="The Solder Fume Extractor" width="720"/>
+<img src="Pictures/Stand_and_Extractor.png" alt="The stand, the solder fume extractor, and the extractor on its stand" width="720"/>
 
 [![Blog](https://img.shields.io/badge/Build%20Guide-ro--h--bots-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://ro-h-bots.blogspot.com/2026/06/solder-fume-extractor.html)
 [![YouTube](https://img.shields.io/badge/See%20it%20run-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=w06uP-Srhxs)
@@ -21,6 +21,9 @@
 
 ---
 
+> [!TIP]
+> Claude was used for repo organization. A human made this device.
+
 ## Overview
 
 A desktop fume extractor designed for my own solder table, because the commercial ones all seemed to be built with planned obsolescence in mind.
@@ -33,7 +36,7 @@ An **Arctic P14 Pro** PWM fan pulls fumes through a **carbon filter**. Fan speed
 
 - **Tool-free filter swaps** — the magnetic cover snaps on and off in seconds
 - **Fine speed control** with a multi-turn precision pot
-- **25 kHz PWM** — above human hearing, so no fan whine; never drops below 5 % duty
+- **25 kHz PWM** — above human hearing, so no fan whine; never drops below 6 % duty, so the fan keeps turning
 - **Custom grills on both sides** of the fan keep fingers and filter material out of the blades
 - **One-piece main body** with embedded nuts and magnets
 - Metal washers on the sides protect the plastic where the stand clamps on
@@ -46,18 +49,42 @@ An **Arctic P14 Pro** PWM fan pulls fumes through a **carbon filter**. Fan speed
 
 | The real thing |  |  |
 | :---: | :---: | :---: |
-| <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/IMG_20260515_195002534_HDR.jpg" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/Screenshot_20261025-032235.png" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/Screenshot_20261025-032417.png" width="260"/> |
-| <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/Screenshot_20261025-032223.png" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/Screenshot_20261025-032428.png" width="260"/> | <img src="Pictures/Real%20Pictures%20of%20Solder%20Fume%20Extractor/IMG_20251010_112719320.jpg" width="260"/> |
+| <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Front.jpg" width="260"/> | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Magnetic_Filter_Cover_Off.png" width="260"/> | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Fan_with_Filter_Removed.png" width="260"/> |
+| <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Controls_and_DC_Plug.png" width="260"/> | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Back.png" width="260"/> | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Electronics_Housing_Inside.jpg" width="260"/> |
 
-| Full Assembly | Printed Parts | Stand — Concept 1 |
+### Solder fume extractor
+
+| With hardware | Without hardware | Electronics panel |
 | :---: | :---: | :---: |
-| <img src="Pictures/Showcasing/01_cover.png" width="260"/> | <img src="Pictures/Showcasing/02_parts_overview.png" width="260"/> | <img src="Pictures/Showcasing/08_stand_concept1.png" width="260"/> |
+| <img src="Pictures/With%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Extractor_WithHardware.png" width="260"/> | <img src="Pictures/Without%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Extractor_WithoutHardware.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Solder%20Fume%20Extractor/Electronics_Panel_with_Controls.png" width="260"/> |
 
-| Main Body | Filter Cover | Back Plate |
+| Main body, see-through | Filter cover, see-through | Back plate |
 | :---: | :---: | :---: |
-| <img src="Pictures/Showcasing/03_main_body.png" width="260"/> | <img src="Pictures/Showcasing/04_back_cover.png" width="260"/> | <img src="Pictures/Showcasing/05_back_plate.png" width="260"/> |
+| <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Solder%20Fume%20Extractor/Main_Body_with_Nuts_and_Magnets.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Solder%20Fume%20Extractor/Filter_Cover_with_Magnets.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Solder%20Fume%20Extractor/Back_Plate_with_Screws.png" width="260"/> |
 
-*Want to spin these around? The blog post has interactive 3D viewers.*
+### Stand
+
+| Extractor on the stand | With hardware | Without hardware |
+| :---: | :---: | :---: |
+| <img src="Pictures/With%20Hardware/Assemblies/Assembly_Solder_Fume_Extractor_WithHardware.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Stand_WithHardware.png" width="260"/> | <img src="Pictures/Without%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Stand_WithoutHardware.png" width="260"/> |
+
+| Swivel, cut open | Bracket and side knobs | Base, see-through |
+| :---: | :---: | :---: |
+| <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Stand/Swivel_with_Bearing_and_Nuts.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Stand/U_Bracket_with_Knobs_and_Bolts.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Stand/Base_with_Nuts_and_Screws.png" width="260"/> |
+
+### Inside the joints
+
+| Swivel joint | Bearing seat | Side knob |
+| :---: | :---: | :---: |
+| <img src="Pictures/Hardware%20CrossSections/Swivel_Joint.png" width="260"/> | <img src="Pictures/Hardware%20CrossSections/Bearing_Seat.png" width="260"/> | <img src="Pictures/Hardware%20CrossSections/Side_Knob_Bolt.png" width="260"/> |
+
+| Base to bearing holder | Filter cover magnets | Electronics panel |
+| :---: | :---: | :---: |
+| <img src="Pictures/Hardware%20CrossSections/Base_to_Bearing_Holder_Bolt.png" width="260"/> | <img src="Pictures/Hardware%20CrossSections/Filter_Cover_Magnets.png" width="260"/> | <img src="Pictures/Hardware%20CrossSections/Dial_Switch_and_LED.png" width="260"/> |
+
+The full set of cross-sections is in [`Pictures/Hardware CrossSections`](Pictures/Hardware%20CrossSections). Every part and assembly also has a render with the same name as its STEP file, in the same folders, under [`Pictures`](Pictures).
+
+*Want to spin these around? The blog post has interactive 3D viewers, and the models are in [`CAD/GLTF Files`](CAD/GLTF%20Files).*
 
 </div>
 
@@ -69,40 +96,98 @@ For the full write-up, interactive 3D models and a video of the real thing, head
 [The Solder Fume Extractor Guide](https://ro-h-bots.blogspot.com/2026/06/solder-fume-extractor.html)
 
 > [!NOTE]
-> The stand is still a work in progress. Concept 1 is in the repo; Concept 2 — simpler and less intrusive — is on the way.
+> The stand is finished. Concept 2, simpler and less intrusive, is the final design. The older Concept 1 is kept in `CAD/Legacy Stuff/Stand Concept 1/`.
 
 ---
 
 ## Bill of Materials (BOM)
 
-| Quantity | Item Description |
-| :---: | :--- |
-| **1x** | Arctic P14 Pro PWM fan |
-| **1x** | Carbon filter |
-| **1x** | ESP32 development board |
-| **1x** | Multi-turn precision potentiometer *(Bourns 3590S-2-102L, 1 kΩ)* + printed knob |
-| **1x** | Power switch |
-| **1x** | DC barrel jack, 5.5 x 2.5 mm |
-| **—** | M3 x 8 mm and M3 x 10 mm Allen bolts |
-| **—** | M3 nuts *(embedded during printing)* |
-| **—** | 4 x 4 mm and 4 x 1.5 mm neodymium magnets |
-| **2x** | M8 washers *(super-glued to the sides for the stand)* |
-| **1x** | Set of 3D printed parts *(Found in the `CAD/Solder Fume Extractor CAD/STLs` folder)* |
+### Printed parts
 
-> Exact screw, nut and magnet counts can be read off the STEP files in `CAD/Solder Fume Extractor CAD/Steps/`.
+<div align="center">
+<img src="Pictures/Exploded_Parts.png" alt="Exploded view of the extractor and the stand. Every printed part is named, with a short note on what it does." width="900"/>
+</div>
+
+Every name in the picture is also the name of its STEP and STL file.
+
+| Extractor part | Qty | What it does | Files |
+| :--- | :---: | :--- | :---: |
+| Main_Body | 1 | Holds the fan and filter, with nuts and magnets embedded | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Solder%20Fume%20Extractor/Main_Body.step) · [STL](CAD/STL%20Files/Solder%20Fume%20Extractor/Main_Body.stl) |
+| Filter_Cover | 1 | Magnetic front grille, snaps on and off | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Solder%20Fume%20Extractor/Filter_Cover.step) · [STL](CAD/STL%20Files/Solder%20Fume%20Extractor/Filter_Cover.stl) |
+| Back_Plate | 1 | Rear grille over the fan | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Solder%20Fume%20Extractor/Back_Plate.step) · [STL](CAD/STL%20Files/Solder%20Fume%20Extractor/Back_Plate.stl) |
+| Electronics_Housing | 1 | Holds the ESP32, dial, switch, LED and DC jack | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Solder%20Fume%20Extractor/Electronics_Housing.step) · [STL](CAD/STL%20Files/Solder%20Fume%20Extractor/Electronics_Housing.stl) |
+| Pot_Knob | 1 | Sets the fan speed | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Solder%20Fume%20Extractor/Pot_Knob.step) · [STL](CAD/STL%20Files/Solder%20Fume%20Extractor/Pot_Knob.stl) |
+
+| Stand part | Qty | What it does | Files |
+| :--- | :---: | :--- | :---: |
+| U_Bracket | 1 | Carries the extractor | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/U_Bracket.step) · [STL](CAD/STL%20Files/Stand/U_Bracket.stl) |
+| Side_Knob | 2 | Tighten to hold the tilt | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Side_Knob.step) · [STL](CAD/STL%20Files/Stand/Side_Knob.stl) |
+| Bearing_Shaft | 1 | Joins the bracket to the bearing | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Bearing_Shaft.step) · [STL](CAD/STL%20Files/Stand/Bearing_Shaft.stl) |
+| Bearing_Top_Plate | 1 | Clamps the bearing's outer ring | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Bearing_Top_Plate.step) · [STL](CAD/STL%20Files/Stand/Bearing_Top_Plate.stl) |
+| Bearing_Stopper | 1 | Clamps the bearing's inner ring | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Bearing_Stopper.step) · [STL](CAD/STL%20Files/Stand/Bearing_Stopper.stl) |
+| Bearing_Holder | 1 | Houses the 6005 bearing | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Bearing_Holder.step) · [STL](CAD/STL%20Files/Stand/Bearing_Holder.stl) |
+| Stand_Base | 1 | Foot of the stand | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Stand_Base.step) · [STL](CAD/STL%20Files/Stand/Stand_Base.stl) |
+| Stand_Bottom_Plate | 1 | Closes the base underneath | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Stand_Bottom_Plate.step) · [STL](CAD/STL%20Files/Stand/Stand_Bottom_Plate.stl) |
+| Print_Helper_M3_Nut | 6 | 0.2 mm disc over each M3 nut in the bearing holder | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Print_Helper_M3_Nut.step) · [STL](CAD/STL%20Files/Stand/Print_Helper_M3_Nut.stl) |
+| Print_Helper_M4_Nut | 5 | 0.2 mm disc over each M4 nut in the bearing holder | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Print_Helper_M4_Nut.step) · [STL](CAD/STL%20Files/Stand/Print_Helper_M4_Nut.stl) |
+
+> [!TIP]
+> The magnets, the M3 nuts in the main body and base, and all the nuts in the bearing holder are embedded: pause the print, drop them in, carry on. Every pause height is in [Printing and Assembly](CAD/STL%20Files/README.md). The M8 nuts slot in from inside the finished main body. In the bearing holder, a print helper disc goes on top of each nut: dab it lightly with B7000 glue just before seating it. The main body uses its own disc, [`M3_Nut_Mask.stl`](CAD/STL%20Files/Solder%20Fume%20Extractor/M3_Nut_Mask.stl).
+
+### Hardware
+
+All screws and nuts are stainless steel 304.
+
+| Item | Extractor | Stand | Total | Where it goes |
+| :--- | :---: | :---: | :---: | :--- |
+| M3 x 8 mm Allen screw | 8 | | **8** | Electronics housing to main body |
+| M3 x 10 mm Allen screw | 14 | | **14** | Back plate to main body |
+| M3 x 25 mm Allen screw | | 4 | **4** | U bracket, through the shaft, into the stopper |
+| M3 x 8 mm countersunk screw | | 26 | **26** | 6 in the bearing top plate, 20 in the bottom plate |
+| M4 x 20 mm Allen screw | | 5 | **5** | Base to bearing holder |
+| M8 x 30 mm hex bolt | | 2 | **2** | One through each side knob |
+| M3 nut | 14 | 30 | **44** | 14 main body, 20 base, 6 bearing holder, 4 stopper |
+| M4 lock nut | | 5 | **5** | Bearing holder |
+| M8 nut | 2 | | **2** | Main body, one per side, for the side knob bolts |
+| M8 washer | 2 | | **2** | Super-glued to the sides, protects the plastic |
+| 6005 ball bearing, 25 x 47 x 12 mm | | 1 | **1** | Bearing holder |
+| Neodymium magnet, 4 x 4 mm | 30 | | **30** | Main body |
+| Neodymium magnet, 4 x 1.5 mm | 30 | | **30** | Filter cover |
+
+### Electronics and airflow
+
+| Quantity | Item Description | Link |
+| :---: | :--- | :---: |
+| **1x** | Arctic P14 Pro PWM fan | [Arctic](https://www.arctic.de/en/P14-Pro/ACFAN00313A) |
+| **1x** | Carbon filter, 130 x 130 x 10 mm | |
+| **1x** | Seeed Studio XIAO ESP32C3 board | [Seeed Studio](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html) |
+| **1x** | Buck converter, 12 V to 5 V, for the XIAO | |
+| **1x** | Multi-turn precision potentiometer *(Bourns 3590S-2-102L, 1 kΩ)* | [Datasheet](Documentations/Potentiometer%203590S-2-102L.pdf) |
+| **1x** | Power switch, ON-OFF-ON toggle *(RS PRO 206-6998, a plain ON-OFF one works too)* | [RS](https://uk.rs-online.com/web/p/products/2066998) |
+| **1x** | DC barrel jack, 5.5 x 2.5 mm | [Drawing](Documentations/dc_jack_5d5_2d5.jpg) |
+| **1x** | 12 mm panel LED, yellow, 10-24 V | |
+| **1x** | 12 V DC adapter, 1 A or more, 5.5 x 2.5 mm plug | |
+
+---
+
+## Printing & Assembly
+
+The parts print in PETG with 0.2 mm layers. The settings, every pause and the build itself, step by step, are in **[Printing and Assembly](CAD/STL%20Files/README.md)**.
 
 ---
 
 ## Wiring & Firmware
 
-The insides are deliberately simple: fan, pot and switch wired to the ESP32.
+The insides are deliberately simple: a fan, a dial and a switch around a XIAO ESP32C3, all running from one 12 V adapter.
 
-| Signal | ESP32 Pin | Notes |
-| :--- | :---: | :--- |
-| Fan PWM | `GPIO 7` | 25 kHz, 8-bit resolution |
-| Potentiometer wiper | `GPIO 2` | 12-bit ADC, 11 dB attenuation |
+**[Electronics and Programming](Program/README.md)** has the wiring diagram, the parts, how to load the sketch, and what to check if something doesn't work.
 
-The sketch lives in [`Program/Solder_fume_extrator_speedController/`](Program/Solder_fume_extrator_speedController). It maps the pot reading to a fan duty cycle between **5 % and 100 %**, updating every 100 ms.
+| Signal | XIAO pin | In the sketch | Notes |
+| :--- | :---: | :---: | :--- |
+| Fan PWM | `D5` | `GPIO 7` | 25 kHz, 8-bit resolution |
+| Potentiometer wiper | `D0` | `GPIO 2` | 12-bit ADC, 11 dB attenuation |
+
+The sketch lives in [`Program/Solder_Fume_Extractor_Speed_Controller/`](Program/Solder_Fume_Extractor_Speed_Controller). It maps the pot reading to a fan duty cycle between **6 % and 100 %**, updating every 100 ms.
 
 > [!IMPORTANT]
 > The sketch uses the `ledcAttach()` API, so it needs **Arduino-ESP32 core 3.x** or newer.
@@ -114,18 +199,30 @@ The sketch lives in [`Program/Solder_fume_extrator_speedController/`](Program/So
 ```
 Solder-Fume-Extractor/
 ├── CAD/
-│   ├── Solder Fume Extractor CAD/
-│   │   ├── STLs/                # Files to print
-│   │   ├── Steps/               # STEP assemblies + unique parts
-│   │   └── Prts/                # Native part files
-│   ├── Blender Project/         # Full assembly, exploded view, stand concept
-│   ├── GLTFs/                   # Web-ready 3D models + model-viewer pages
-│   └── Arctic Fans CAD/         # Fan reference models
-├── Documentations/              # Potentiometer datasheet, DC jack drawings
-├── Pictures/                    # Real photos + renders
+│   ├── Step Files/
+│   │   ├── With Hardware/
+│   │   │   ├── Assemblies/            # Full assembly
+│   │   │   │   ├── Sub-Assemblies/        # Extractor, Stand
+│   │   │   │   └── Sub-Sub-Assemblies/    # Each printed part with its own hardware
+│   │   │   ├── Parts/                 # Solder Fume Extractor/, Stand/
+│   │   │   └── Hardware/              # Bearings, electronics, fasteners, filter, magnets
+│   │   └── Without Hardware/          # Same layout, printed parts only
+│   ├── STL Files/                     # Files to print, with the printing and assembly guide
+│   ├── GLTF Files/                    # Animated 3D models for the web, with a preview page
+│   ├── Blender Project/               # Full assembly, exploded view
+│   └── Legacy Stuff/                  # Older native part files and web models, Stand Concept 1
+├── Pictures/
+│   ├── With Hardware/                 # A render of every STEP file, same folders as Step Files
+│   ├── Without Hardware/
+│   ├── Hardware CrossSections/        # Every joint cut open and labelled
+│   ├── Real Pictures/                 # Photos: Solder Fume Extractor/, Stand/
+│   └── Legacy Stuff/                  # Older renders
+├── Documentations/                    # Potentiometer datasheet, DC jack drawing
 ├── Program/
-│   └── Solder_fume_extrator_speedController/   # Arduino sketch
-├── LICENSE.txt
+│   ├── README.md                      # Electronics and programming: parts, wiring, loading the sketch
+│   ├── Wiring_Diagram.png
+│   └── Solder_Fume_Extractor_Speed_Controller/   # Arduino sketch
+├── LICENSE
 └── README.md
 ```
 

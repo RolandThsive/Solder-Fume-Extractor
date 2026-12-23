@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solder Fume Extractor: 3D models</title>
+<!--
+  Preview of every model in ../3D_models, using its poster and its settings file.
+  Needs a web server: run  python -m http.server  in the "GLTF Files" folder,
+  then open  http://localhost:8000/Viewer/
+-->
+<style>
+  :root { --ink: #1d2023; --soft: #5f666d; --line: #dfe2e5; --accent: #1a66ad; }
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; min-height: 620px; display: flex; flex-direction: column; background: #fff; color: var(--ink); font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 20px 28px 0; }
+  h1 { margin: 0; font-size: 22px; font-weight: 650; }
+  #note { margin: 4px 0 0; color: var(--soft); min-height: 1.45em; }
+  #stage { position: relative; flex: 1; min-height: 0; }
+  model-viewer { width: 100%; height: 100%; --progress-bar-color: var(--accent); }
+  #play { position: absolute; right: 28px; bottom: 14px; padding: 8px 16px; font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+  nav { display: flex; gap: 10px; padding: 14px 28px 22px; overflow-x: auto; border-top: 1px solid var(--line); }
+  nav button { flex: 0 0 132px; padding: 8px 6px; font: inherit; font-size: 13.5px; line-height: 1.25; color: var(--soft); background: none; border: 1px solid transparent; border-radius: 10px; cursor: pointer; }
+  nav img { display: block; width: 100%; height: 84px; margin-bottom: 6px; object-fit: contain; }
+  nav button:hover, #play:hover { border-color: #aeb4ba; }
+  nav button[aria-current="true"] { color: var(--ink); border-color: var(--accent); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media (max-width: 600px) { header { padding: 16px 16px 0; } nav { padding: 12px 16px 16px; } #play { right: 16px; } #note { min-height: 2.9em; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Solder Fume Extractor</h1>
+  <p id="note"></p>
+</header>
+<div id="stage">
+  <model-viewer id="viewer"></model-viewer>
+  <button id="play" type="button">Pause</button>
+</div>
+<nav id="models" aria-label="Models"></nav>
+
+<script>
+  // file name (without "SolderFumeExtractor_") , short label , title , what it shows
+  const MODELS = [
+    ["FullAssembly_Animated", "Tilt and swivel", "Full assembly, animated", "The fan spins while the extractor tilts down and up, then swivels to each side."],
+    ["FullAssembly", "Full assembly", "Full assembly", "The extractor on its stand, with the fan spinning."],
+    ["FullAssembly_Exploded", "Full assembly, exploded", "Full assembly, exploded", "Every part of the extractor and the stand comes apart, then goes back together."],
+    ["WithoutStand", "Extractor", "Extractor without the stand", "The extractor on its own, with the fan spinning."],
+    ["WithoutStand_Exploded", "Extractor, exploded", "Extractor, exploded", "Every part of the extractor comes apart, then goes back together."],
+    ["Stand", "Stand", "Stand", "The stand on its own, swivelling on its bearing."],
+    ["Stand_Exploded", "Stand, exploded", "Stand, exploded", "Every part of the stand comes apart, then goes back together."]
+  ];
+  const $ = (id) => document.getElementById(id);
+  const viewer = $("viewer"), file = (folder, name, ext) => `../${folder}/SolderFumeExtractor_${name}.${ext}`;
+  let current = -1;
+
+  // settings files: "key = value" per line, none = not set, true = a plain flag
+  const readSettings = async (name) => {
+    const answer = await fetch(file("ModelParameters", name, "txt"));
+    if (!answer.ok) throw new Error(answer.status);
+    return (await answer.text()).split("\n").map((l) => l.split(/ = (.*)/)).filter((p) => p.length > 1).map(([k, v]) => [k.trim(), v.trim()]);
+  };
+
+  const show = async (i) => {
+    if (i === current) return;
+    const first = current < 0;
+    current = i;
+    const [name, , title, note] = MODELS[i];
+    $("title").textContent = title;
+    $("note").textContent = note;
+    const buttons = [...$("models").children];
+    buttons.forEach((b, n) => b.setAttribute("aria-current", n === i));
+    $("models").scrollLeft = buttons[i].offsetLeft - ($("models").clientWidth - buttons[i].clientWidth) / 2;
+    try {
+      const settings = await readSettings(name);
+      if (i !== current) return;                          // another model was picked meanwhile
+      await customElements.whenDefined("model-viewer");
+      settings.forEach(([k, v]) => (v === "none" || v === "false") ? viewer.removeAttribute(k) : viewer.setAttribute(k, v === "true" ? "" : v));
+      viewer.poster = file("Posters", name, "webp");
+      if (!first) viewer.showPoster();                    // do not keep the old model on screen while the new one loads
+      viewer.src = file("3D_models", name, "glb");
+      await viewer.updateComplete;
+      viewer.dismissPoster();
+      $("play").textContent = "Pause";
+      history.replaceState(null, "", "#" + name);
+    } catch (e) {
+      $("note").textContent = location.protocol === "file:"
+        ? "This page needs a web server. Run  python -m http.server  in the GLTF Files folder, then open http://localhost:8000/Viewer/"
+        : "This model could not be loaded.";
+    }
+  };
+
+  MODELS.forEach(([name, label], i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.innerHTML = `<img src="${file("Posters", name, "webp")}" alt="">${label}`;
+    b.addEventListener("click", () => show(i));
+    $("models").append(b);
+  });
+  $("play").addEventListener("click", () => {
+    if (viewer.paused) viewer.play(); else viewer.pause();
+    $("play").textContent = viewer.paused ? "Play" : "Pause";
+  });
+  show(Math.max(0, MODELS.findIndex(([name]) => "#" + name === location.hash)));
+</script>
+<script type="module" src="https://unpkg.com/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
+</body>
+</html>
