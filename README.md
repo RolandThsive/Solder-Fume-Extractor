@@ -21,7 +21,7 @@
 
 ---
 
-> [!TIP]
+> [!NOTE]
 > Claude was used for repo organization. A human made this device.
 
 ## Overview
