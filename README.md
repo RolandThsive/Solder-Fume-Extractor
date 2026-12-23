@@ -6,7 +6,7 @@
 <img src="Pictures/Stand_and_Extractor.png" alt="The stand, the solder fume extractor, and the extractor on its stand" width="720"/>
 
 [![Blog](https://img.shields.io/badge/Build%20Guide-ro--h--bots-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://ro-h-bots.blogspot.com/2026/06/solder-fume-extractor.html)
-[![YouTube](https://img.shields.io/badge/See%20it%20run-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=w06uP-Srhxs)
+[![YouTube](https://img.shields.io/badge/See%20it%20run-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/playlist?list=PLKhtuBjjb288&si=3WGMQpyZcZBi5XoU)
 [![Onshape](https://img.shields.io/badge/Open%20in-Onshape-0A6EB4?style=for-the-badge&logo=onshape&logoColor=white)](https://cad.onshape.com/documents/689eae8832c9e5b358a0d865/w/9aa0592dbbfb7a2392f03be2/e/a9e0088fc2e3c62d244e5f8b?renderMode=0&uiState=6b2bbf59b7b009fb2a6a38b5)
 
 [![Instagram](https://img.shields.io/badge/@ro__h__bots-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ro_h_bots)
