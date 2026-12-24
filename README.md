@@ -129,11 +129,11 @@ Every name in the picture is also the name of its STEP and STL file.
 | Bearing_Holder_Cover_Ring | 1 | Hides any warp at the edge of the bearing holder | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Bearing_Holder_Cover_Ring.step) · [STL](CAD/STL%20Files/Stand/Bearing_Holder_Cover_Ring.stl) |
 | Stand_Base | 1 | Foot of the stand | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Stand_Base.step) · [STL](CAD/STL%20Files/Stand/Stand_Base.stl) |
 | Stand_Bottom_Plate | 1 | Closes the base underneath | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Stand_Bottom_Plate.step) · [STL](CAD/STL%20Files/Stand/Stand_Bottom_Plate.stl) |
-| Print_Helper_M3_Nut | 6 | 0.2 mm disc over each M3 nut in the bearing holder | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Print_Helper_M3_Nut.step) · [STL](CAD/STL%20Files/Stand/Print_Helper_M3_Nut.stl) |
+| Print_Helper_M3_Nut | 26 | 0.2 mm disc over each M3 nut, 20 in the base and 6 in the bearing holder | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Print_Helper_M3_Nut.step) · [STL](CAD/STL%20Files/Stand/Print_Helper_M3_Nut.stl) |
 | Print_Helper_M4_Nut | 5 | 0.2 mm disc over each M4 nut in the bearing holder | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Print_Helper_M4_Nut.step) · [STL](CAD/STL%20Files/Stand/Print_Helper_M4_Nut.stl) |
 
 > [!TIP]
-> The magnets, the M3 nuts in the main body and base, and all the nuts in the bearing holder are embedded: pause the print, drop them in, carry on. Every pause height is in [Printing and Assembly](CAD/STL%20Files/README.md). The M8 nuts slot in from inside the finished main body. In the bearing holder, a print helper disc goes on top of each nut: dab it lightly with B7000 glue just before seating it. The main body uses its own disc, [`M3_Nut_Mask.stl`](CAD/STL%20Files/Solder%20Fume%20Extractor/M3_Nut_Mask.stl).
+> The magnets, the M3 nuts in the main body and base, and all the nuts in the bearing holder are embedded: pause the print, drop them in, carry on. Every pause height is in [Printing and Assembly](CAD/STL%20Files/README.md). The M8 nuts slot in from inside the finished main body. In the base and the bearing holder, a print helper disc goes on top of each nut: dab it lightly with B7000 glue just before seating it. The main body uses its own disc, [`M3_Nut_Mask.stl`](CAD/STL%20Files/Solder%20Fume%20Extractor/M3_Nut_Mask.stl).
 
 ### Hardware
 

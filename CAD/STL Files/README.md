@@ -39,7 +39,7 @@ That's about 590 g of PETG, plus supports. For the main body, support from the b
 | Bearing_Stopper | 1 | 33 x 33 x 4 mm | No | 4 g | [STL](Stand/Bearing_Stopper.stl) |
 | Bearing_Top_Plate | 1 | 80 x 80 x 3 mm | No | 14 g | [STL](Stand/Bearing_Top_Plate.stl) |
 | Side_Knob | 2 | 35 x 35 x 20 mm | No | 19 g each | [STL](Stand/Side_Knob.stl) |
-| Print_Helper_M3_Nut | 6 | 10 x 10 x 0.2 mm | No | | [STL](Stand/Print_Helper_M3_Nut.stl) |
+| Print_Helper_M3_Nut | 26 | 10 x 10 x 0.2 mm | No | | [STL](Stand/Print_Helper_M3_Nut.stl) |
 | Print_Helper_M4_Nut | 5 | 12 x 12 x 0.2 mm | No | | [STL](Stand/Print_Helper_M4_Nut.stl) |
 
 > [!IMPORTANT]
@@ -63,7 +63,7 @@ Most of the nuts and all of the magnets end up inside the plastic. The print sto
 | Main_Body | **45.2 mm** | Drop in 14 M3 nuts, with an `M3_Nut_Mask` on top of each |
 | Filter_Cover | **2.6 mm** | Drop in 30 magnets, 4 x 1.5 mm |
 | Electronics_Housing | **46.0 mm** | Colour the spot under the signature with a black marker. It shows through the letters |
-| Stand_Base | **23.2 mm** | Drop in 20 M3 nuts. The `M3_Nut_Mask` fits here too |
+| Stand_Base | **23.2 mm** | Drop in 20 M3 nuts, with a `Print_Helper_M3_Nut` on top of each |
 | Bearing_Holder | **13.8 mm** | Drop in 5 M4 lock nuts, with a `Print_Helper_M4_Nut` on top of each |
 | Bearing_Holder | **38.4 mm** | Drop in 6 M3 nuts, with a `Print_Helper_M3_Nut` on top of each |
 
