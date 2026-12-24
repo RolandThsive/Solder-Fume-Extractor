@@ -34,6 +34,7 @@ That's about 590 g of PETG, plus supports. For the main body, support from the b
 | Stand_Bottom_Plate | 1 | 240 x 120 x 2.4 mm | No | 86 g | [STL](Stand/Stand_Bottom_Plate.stl) |
 | U_Bracket | 1 | 195 x 181 x 40 mm | No | 258 g | [STL](Stand/U_Bracket.stl) |
 | Bearing_Holder | 1 | 100 x 100 x 40 mm | No | 284 g | [STL](Stand/Bearing_Holder.stl) |
+| Bearing_Holder_Cover_Ring | 1 | 110 x 110 x 6 mm | No | 13 g | [STL](Stand/Bearing_Holder_Cover_Ring.stl) |
 | Bearing_Shaft | 1 | 33 x 33 x 16 mm | No | 11 g | [STL](Stand/Bearing_Shaft.stl) |
 | Bearing_Stopper | 1 | 33 x 33 x 4 mm | No | 4 g | [STL](Stand/Bearing_Stopper.stl) |
 | Bearing_Top_Plate | 1 | 80 x 80 x 3 mm | No | 14 g | [STL](Stand/Bearing_Top_Plate.stl) |
@@ -43,7 +44,7 @@ That's about 590 g of PETG, plus supports. For the main body, support from the b
 
 > [!IMPORTANT]
 > - `Stand_Base`, `Stand_Bottom_Plate` and `U_Bracket` are too big for a 180 mm bed like the A1 mini's. They were printed on an A2L, and they also fit on a 256 mm bed, such as the Bambu Lab A1 or P1S.
-> - Print the `Bearing_Holder` with a **25 mm outer brim**. It then takes up 150 x 150 mm on the bed.
+> - Print the `Bearing_Holder` with a **25 mm outer brim**. It then takes up 150 x 150 mm on the bed. If its edge still warps a little, the `Bearing_Holder_Cover_Ring` hides it.
 
 > [!NOTE]
 > The stand is being test-printed now, and its tested settings will be added here. Until then, the extractor's settings are a good place to start.
@@ -80,7 +81,7 @@ These heights are for 0.2 mm layers, and each one is the first layer printed **a
 
 ## Putting it together
 
-You need 2, 2.5 and 3 mm Allen keys, a soldering iron for the electronics, and super glue for the two M8 washers.
+You need 2, 2.5 and 3 mm Allen keys, a soldering iron for the electronics, super glue for the two M8 washers, and B7000 glue for the cover ring.
 
 ### 1. Electronics housing
 
@@ -103,16 +104,17 @@ You need 2, 2.5 and 3 mm Allen keys, a soldering iron for the electronics, and s
 ### 3. Stand
 
 1. Bolt the bearing holder to the base with five **M4 x 20** Allen screws, from underneath.
-2. Close the base with the bottom plate and twenty **M3 x 8** countersunk screws.
-3. Build the swivel as one stack, **before** it goes into the holder. Press four **M3 nuts** into the stopper, then stack from top to bottom: U bracket, shaft (wide end up), top plate (countersinks up), bearing, stopper (nuts down). Tighten the four **M3 x 25** Allen screws through the bracket. The top plate stays loose for now.
-4. Lower the bearing into the holder and screw down the top plate with six **M3 x 8** countersunk screws. Turn the bracket to get at each one.
+2. Drop the cover ring over the bearing holder, bevel up, and glue it to the base with a little **B7000**. Do it now, because later it won't fit over the U bracket.
+3. Close the base with the bottom plate and twenty **M3 x 8** countersunk screws.
+4. Build the swivel as one stack, **before** it goes into the holder. Press four **M3 nuts** into the stopper, then stack from top to bottom: U bracket, shaft (wide end up), top plate (countersinks up), bearing, stopper (nuts down). Tighten the four **M3 x 25** Allen screws through the bracket. The top plate stays loose for now.
+5. Lower the bearing into the holder and screw down the top plate with six **M3 x 8** countersunk screws. Turn the bracket to get at each one.
 
 | Base to bearing holder | Swivel joint | Top plate |
 | :---: | :---: | :---: |
-| <img src="../../Pictures/Hardware%20CrossSections/Base_to_Bearing_Holder_Bolt.png" width="290" alt="Cut through a base screw and its embedded lock nut"/> | <img src="../../Pictures/Hardware%20CrossSections/Swivel_Joint.png" width="290" alt="Cut through the middle of the stand: bracket, shaft, top plate, bearing and stopper"/> | <img src="../../Pictures/Hardware%20CrossSections/Bearing_Top_Plate_Screw.png" width="290" alt="Cut through a top plate screw and its embedded nut"/> |
+| <img src="../../Pictures/Hardware%20CrossSections/Base_to_Bearing_Holder_Bolt.png" width="290" alt="Cut through a base screw and its embedded lock nut"/> | <img src="../../Pictures/Hardware%20CrossSections/Swivel_Joint.png" width="290" alt="Cut through the middle of the stand: bracket, shaft, top plate, bearing, stopper and cover ring"/> | <img src="../../Pictures/Hardware%20CrossSections/Bearing_Top_Plate_Screw.png" width="290" alt="Cut through a top plate screw and its embedded nut"/> |
 
 > [!IMPORTANT]
-> The stopper sits below the bearing. Once the bearing is in the holder, you can't reach it any more, so do step 3 before step 4.
+> The stopper sits below the bearing. Once the bearing is in the holder, you can't reach it any more, so do step 4 before step 5.
 
 ### 4. Extractor on the stand
 

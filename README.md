@@ -126,6 +126,7 @@ Every name in the picture is also the name of its STEP and STL file.
 | Bearing_Top_Plate | 1 | Clamps the bearing's outer ring | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Bearing_Top_Plate.step) · [STL](CAD/STL%20Files/Stand/Bearing_Top_Plate.stl) |
 | Bearing_Stopper | 1 | Clamps the bearing's inner ring | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Bearing_Stopper.step) · [STL](CAD/STL%20Files/Stand/Bearing_Stopper.stl) |
 | Bearing_Holder | 1 | Houses the 6005 bearing | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Bearing_Holder.step) · [STL](CAD/STL%20Files/Stand/Bearing_Holder.stl) |
+| Bearing_Holder_Cover_Ring | 1 | Hides any warp at the edge of the bearing holder | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Bearing_Holder_Cover_Ring.step) · [STL](CAD/STL%20Files/Stand/Bearing_Holder_Cover_Ring.stl) |
 | Stand_Base | 1 | Foot of the stand | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Stand_Base.step) · [STL](CAD/STL%20Files/Stand/Stand_Base.stl) |
 | Stand_Bottom_Plate | 1 | Closes the base underneath | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Stand_Bottom_Plate.step) · [STL](CAD/STL%20Files/Stand/Stand_Bottom_Plate.stl) |
 | Print_Helper_M3_Nut | 6 | 0.2 mm disc over each M3 nut in the bearing holder | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Print_Helper_M3_Nut.step) · [STL](CAD/STL%20Files/Stand/Print_Helper_M3_Nut.stl) |
