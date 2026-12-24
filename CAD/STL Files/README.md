@@ -10,19 +10,19 @@ From the files in this folder to a finished extractor on its stand: what to prin
 
 The extractor was printed in PETG on a Bambu Lab A1 mini, with 0.2 mm layers and a 0.4 mm nozzle. The big parts of the stand were printed on a Bambu Lab A2L.
 
-- **Bambu Studio:** open the [3MF files](Solder%20Fume%20Extractor/Bambu%203MF%20files). They already have the settings, supports and pauses.
+- **Bambu Studio:** open the [3MF files](../3MF%20Files/Solder%20Fume%20Extractor). They already have the settings, supports and pauses.
 - **Any other slicer:** use the STLs. They already lie the right way on the bed, so don't turn them. The pause heights depend on it.
 
 ### Solder fume extractor
 
 | Part | Qty | Size on the bed | Walls, infill | Supports | Weight | Files |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Main_Body | 1 | 171 x 151 x 47 mm | 3, 100 % | Yes | 365 g | [STL](Solder%20Fume%20Extractor/Main_Body.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Main_Body.3mf) |
-| Filter_Cover | 1 | 171 x 151 x 5 mm | 3, 100 % | No | 43 g | [STL](Solder%20Fume%20Extractor/Filter_Cover.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Filter_Cover.3mf) |
-| Back_Plate | 1 | 173 x 151 x 6 mm | 3, 100 % | No | 88 g | [STL](Solder%20Fume%20Extractor/Back_Plate.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Back_Plate.3mf) |
-| Electronics_Housing | 1 | 160 x 40 x 47 mm | 3, 100 % | Yes | 88 g | [STL](Solder%20Fume%20Extractor/Electronics_Housing.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Electronics_Housing.3mf) |
-| Pot_Knob | 1 | 24 x 24 x 18 mm | 2, 15 % | No | under 9 g | [STL](Solder%20Fume%20Extractor/Pot_Knob.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/Pot_Knob.3mf) |
-| M3_Nut_Mask | 14 | 6 x 5 x 0.2 mm | one layer | No | | [STL](Solder%20Fume%20Extractor/M3_Nut_Mask.stl) · [3MF](Solder%20Fume%20Extractor/Bambu%203MF%20files/M3_Nut_Mask.3mf) |
+| Main_Body | 1 | 171 x 151 x 47 mm | 3, 100 % | Yes | 365 g | [STL](Solder%20Fume%20Extractor/Main_Body.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/Main_Body.3mf) |
+| Filter_Cover | 1 | 171 x 151 x 5 mm | 3, 100 % | No | 43 g | [STL](Solder%20Fume%20Extractor/Filter_Cover.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/Filter_Cover.3mf) |
+| Back_Plate | 1 | 173 x 151 x 6 mm | 3, 100 % | No | 88 g | [STL](Solder%20Fume%20Extractor/Back_Plate.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/Back_Plate.3mf) |
+| Electronics_Housing | 1 | 160 x 40 x 47 mm | 3, 100 % | Yes | 88 g | [STL](Solder%20Fume%20Extractor/Electronics_Housing.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/Electronics_Housing.3mf) |
+| Pot_Knob | 1 | 24 x 24 x 18 mm | 2, 15 % | No | under 9 g | [STL](Solder%20Fume%20Extractor/Pot_Knob.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/Pot_Knob.3mf) |
+| M3_Nut_Mask | 14 | 6 x 5 x 0.2 mm | one layer | No | | [STL](Solder%20Fume%20Extractor/M3_Nut_Mask.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/M3_Nut_Mask.3mf) |
 
 That's about 590 g of PETG, plus supports. For the main body, support from the bed only and keep it off the rim, where the magnet pockets are.
 

@@ -199,6 +199,7 @@ Solder-Fume-Extractor/
 │   │   │   └── Hardware/              # Bearings, electronics, fasteners, filter, magnets
 │   │   └── Without Hardware/          # Same layout, printed parts only
 │   ├── STL Files/                     # Files to print, with the printing and assembly guide
+│   ├── 3MF Files/                     # Bambu Studio projects with settings, supports and pauses
 │   ├── GLTF Files/                    # Animated 3D models for the web, with a preview page
 │   ├── Blender Project/               # Full assembly, exploded view
 │   └── Legacy Stuff/                  # Older native part files and web models, Stand Concept 1
