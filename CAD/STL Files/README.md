@@ -69,7 +69,6 @@ Most of the nuts and all of the magnets end up inside the plastic. The print sto
 
 These heights are for 0.2 mm layers, and each one is the first layer printed **after** the pause. In Bambu Studio, slice the part, drag the layer slider to that height, right-click the **+** and choose **Add Pause**.
 
-- **Electronics housing:** the 3MF pauses one layer earlier, at 45.8 mm. Move that pause up to 46.0 mm, or the next layer covers the ink.
 - **Print the discs first.** You need them during the pauses. Dab each print helper with a little B7000 glue just before you seat it.
 - **Lay everything out before you start**, so the print doesn't cool down while it waits.
 - **Nothing may stick out.** Anything above the last printed layer will hit the nozzle.
