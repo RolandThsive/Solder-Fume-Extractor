@@ -163,7 +163,7 @@ All screws and nuts are stainless steel 304.
 
 ## Printing & Assembly
 
-The parts print in PETG with 0.2 mm layers. The settings, every pause and the build itself, step by step, are in **[Printing and Assembly](CAD/STL%20Files/README.md)**.
+The parts print in PETG with 0.2 mm layers. The settings, every pause and the build itself, step by step, are in **[Printing and Assembly](CAD/STL%20Files/README.md)**. All 6 plates of the extractor are also in one Bambu Studio project: [SolderFumeExtractor_AllPlates.3mf](CAD/3MF%20Files/Solder%20Fume%20Extractor/SolderFumeExtractor_AllPlates.3mf).
 
 ---
 

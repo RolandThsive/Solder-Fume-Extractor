@@ -10,7 +10,7 @@ From the files in this folder to a finished extractor on its stand: what to prin
 
 The extractor was printed in PETG on a Bambu Lab A1 mini, with 0.2 mm layers and a 0.4 mm nozzle. The big parts of the stand were printed on a Bambu Lab A2L.
 
-- **Bambu Studio:** open the [3MF files](../3MF%20Files/Solder%20Fume%20Extractor). They already have the settings, supports and pauses.
+- **Bambu Studio:** open [SolderFumeExtractor_AllPlates.3mf](../3MF%20Files/Solder%20Fume%20Extractor/SolderFumeExtractor_AllPlates.3mf) with all 6 plates of the extractor in one project, or the [single files](../3MF%20Files/Solder%20Fume%20Extractor). They already have the settings, supports and pauses. Open them as a project. If you only import the geometry, all of that is gone.
 - **Any other slicer:** use the STLs. They already lie the right way on the bed, so don't turn them. The pause heights depend on it.
 
 ### Solder fume extractor
@@ -25,6 +25,8 @@ The extractor was printed in PETG on a Bambu Lab A1 mini, with 0.2 mm layers and
 | M3_Nut_Mask | 14 | 6 x 5 x 0.2 mm | one layer | No | | [STL](Solder%20Fume%20Extractor/M3_Nut_Mask.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/M3_Nut_Mask.3mf) |
 
 That's about 590 g of PETG, plus supports. For the main body, support from the bed only and keep it off the rim, where the magnet pockets are.
+
+In the all plates file, the nut masks are on plate 1. Print them first, because the main body needs 14 of them at its second pause.
 
 ### Stand
 
