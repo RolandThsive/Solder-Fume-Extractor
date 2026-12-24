@@ -164,7 +164,7 @@ All screws and nuts are stainless steel 304.
 
 ## Printing & Assembly
 
-The parts print in PETG with 0.2 mm layers. The settings, every pause and the build itself, step by step, are in **[Printing and Assembly](CAD/STL%20Files/README.md)**. All 6 plates of the extractor are also in one Bambu Studio project: [SolderFumeExtractor_AllPlates.3mf](CAD/3MF%20Files/Solder%20Fume%20Extractor/SolderFumeExtractor_AllPlates.3mf).
+The parts print in PETG with 0.2 mm layers. The settings, every pause and the build itself, step by step, are in **[Printing and Assembly](CAD/STL%20Files/README.md)**. There are also Bambu Studio projects with all plates in one file: the extractor for the [A1 mini](CAD/3MF%20Files/Solder%20Fume%20Extractor/SolderFumeExtractor_AllPlates_a1mini.3mf) or the [A2L](CAD/3MF%20Files/Solder%20Fume%20Extractor/SolderFumeExtractor_AllPlates_a2l.3mf), and the stand for the [A2L](CAD/3MF%20Files/Stand/SolderFumeExtractor_Stand_AllPlates_a2l.3mf).
 
 ---
 
@@ -200,7 +200,7 @@ Solder-Fume-Extractor/
 │   │   │   └── Hardware/              # Bearings, electronics, fasteners, filter, magnets
 │   │   └── Without Hardware/          # Same layout, printed parts only
 │   ├── STL Files/                     # Files to print, with the printing and assembly guide
-│   ├── 3MF Files/                     # Bambu Studio projects with settings, supports and pauses
+│   ├── 3MF Files/                     # Bambu Studio projects for the A1 mini and the A2L
 │   ├── GLTF Files/                    # Animated 3D models for the web, with a preview page
 │   ├── Blender Project/               # Full assembly, exploded view
 │   └── Legacy Stuff/                  # Older native part files and web models, Stand Concept 1, the old nut mask
