@@ -64,25 +64,15 @@ An **Arctic P14 Pro** PWM fan pulls fumes through a **carbon filter**. Fan speed
 
 ### Stand
 
-| Extractor on the stand | With hardware | Without hardware |
-| :---: | :---: | :---: |
-| <img src="Pictures/With%20Hardware/Assemblies/Assembly_Solder_Fume_Extractor_WithHardware.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Stand_WithHardware.png" width="260"/> | <img src="Pictures/Without%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Stand_WithoutHardware.png" width="260"/> |
+| Extractor on the stand | The stand |
+| :---: | :---: |
+| <img src="Pictures/With%20Hardware/Assemblies/Assembly_Solder_Fume_Extractor_WithHardware.png" width="403"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Assemblies/SubAssembly_Stand_WithHardware.png" width="403"/> |
 
 | Swivel, cut open | Bracket and side knobs | Base, see-through |
 | :---: | :---: | :---: |
 | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Stand/Swivel_with_Bearing_and_Nuts.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Stand/U_Bracket_with_Knobs_and_Bolts.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Stand/Base_with_Nuts_and_Screws.png" width="260"/> |
 
-### Inside the joints
-
-| Swivel joint | Bearing seat | Side knob |
-| :---: | :---: | :---: |
-| <img src="Pictures/Hardware%20CrossSections/Swivel_Joint.png" width="260"/> | <img src="Pictures/Hardware%20CrossSections/Bearing_Seat.png" width="260"/> | <img src="Pictures/Hardware%20CrossSections/Side_Knob_Bolt.png" width="260"/> |
-
-| Base to bearing holder | Filter cover magnets | Electronics panel |
-| :---: | :---: | :---: |
-| <img src="Pictures/Hardware%20CrossSections/Base_to_Bearing_Holder_Bolt.png" width="260"/> | <img src="Pictures/Hardware%20CrossSections/Filter_Cover_Magnets.png" width="260"/> | <img src="Pictures/Hardware%20CrossSections/Dial_Switch_and_LED.png" width="260"/> |
-
-The full set of cross-sections is in [`Pictures/Hardware CrossSections`](Pictures/Hardware%20CrossSections). Every part and assembly also has a render with the same name as its STEP file, in the same folders, under [`Pictures`](Pictures).
+Every part and assembly has a render with the same name as its STEP file, in the same folders, under [`Pictures`](Pictures).
 
 *Want to spin these around? The blog post has interactive 3D viewers, and the models are in [`CAD/GLTF Files`](CAD/GLTF%20Files).*
 
