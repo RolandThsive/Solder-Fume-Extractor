@@ -107,6 +107,7 @@ Every name in the picture is also the name of its STEP and STL file.
 | Back_Plate | 1 | Rear grille over the fan | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Solder%20Fume%20Extractor/Back_Plate.step) · [STL](CAD/STL%20Files/Solder%20Fume%20Extractor/Back_Plate.stl) |
 | Electronics_Housing | 1 | Holds the ESP32, dial, switch, LED and DC jack | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Solder%20Fume%20Extractor/Electronics_Housing.step) · [STL](CAD/STL%20Files/Solder%20Fume%20Extractor/Electronics_Housing.stl) |
 | Pot_Knob | 1 | Sets the fan speed | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Solder%20Fume%20Extractor/Pot_Knob.step) · [STL](CAD/STL%20Files/Solder%20Fume%20Extractor/Pot_Knob.stl) |
+| Print_Helper_M3_Nut | 14 | 0.2 mm disc over each M3 nut in the main body | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Solder%20Fume%20Extractor/Print_Helper_M3_Nut.step) · [STL](CAD/STL%20Files/Solder%20Fume%20Extractor/Print_Helper_M3_Nut.stl) |
 
 | Stand part | Qty | What it does | Files |
 | :--- | :---: | :--- | :---: |
@@ -123,7 +124,7 @@ Every name in the picture is also the name of its STEP and STL file.
 | Print_Helper_M4_Nut | 5 | 0.2 mm disc over each M4 nut in the bearing holder | [STEP](CAD/Step%20Files/Without%20Hardware/Parts/Stand/Print_Helper_M4_Nut.step) · [STL](CAD/STL%20Files/Stand/Print_Helper_M4_Nut.stl) |
 
 > [!TIP]
-> The magnets, the M3 nuts in the main body and base, and all the nuts in the bearing holder are embedded: pause the print, drop them in, carry on. Every pause height is in [Printing and Assembly](CAD/STL%20Files/README.md). The M8 nuts slot in from inside the finished main body. In the base and the bearing holder, a print helper disc goes on top of each nut: dab it lightly with B7000 glue just before seating it. The main body uses its own disc, [`M3_Nut_Mask.stl`](CAD/STL%20Files/Solder%20Fume%20Extractor/M3_Nut_Mask.stl).
+> The magnets, the M3 nuts in the main body and base, and all the nuts in the bearing holder are embedded: pause the print, drop them in, carry on. Every pause height is in [Printing and Assembly](CAD/STL%20Files/README.md). A print helper disc goes on top of each embedded nut: dab it lightly with B7000 glue just before seating it. The M8 nuts slot in from inside the finished main body.
 
 ### Hardware
 
@@ -202,7 +203,7 @@ Solder-Fume-Extractor/
 │   ├── 3MF Files/                     # Bambu Studio projects with settings, supports and pauses
 │   ├── GLTF Files/                    # Animated 3D models for the web, with a preview page
 │   ├── Blender Project/               # Full assembly, exploded view
-│   └── Legacy Stuff/                  # Older native part files and web models, Stand Concept 1
+│   └── Legacy Stuff/                  # Older native part files and web models, Stand Concept 1, the old nut mask
 ├── Pictures/
 │   ├── With Hardware/                 # A render of every STEP file, same folders as Step Files
 │   ├── Without Hardware/

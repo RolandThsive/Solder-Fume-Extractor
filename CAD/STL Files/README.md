@@ -22,11 +22,11 @@ The extractor was printed in PETG on a Bambu Lab A1 mini, with 0.2 mm layers and
 | Back_Plate | 1 | 173 x 151 x 6 mm | 3, 100 % | No | 88 g | [STL](Solder%20Fume%20Extractor/Back_Plate.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/Back_Plate.3mf) |
 | Electronics_Housing | 1 | 160 x 40 x 47 mm | 3, 100 % | Yes | 88 g | [STL](Solder%20Fume%20Extractor/Electronics_Housing.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/Electronics_Housing.3mf) |
 | Pot_Knob | 1 | 24 x 24 x 18 mm | 2, 15 % | No | under 9 g | [STL](Solder%20Fume%20Extractor/Pot_Knob.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/Pot_Knob.3mf) |
-| M3_Nut_Mask | 14 | 6 x 5 x 0.2 mm | one layer | No | | [STL](Solder%20Fume%20Extractor/M3_Nut_Mask.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/M3_Nut_Mask.3mf) |
+| Print_Helper_M3_Nut | 14 | 10 x 10 x 0.2 mm | one layer | No | | [STL](Solder%20Fume%20Extractor/Print_Helper_M3_Nut.stl) · [3MF](../3MF%20Files/Solder%20Fume%20Extractor/Print_Helper_M3_Nut.3mf) |
 
 That's about 590 g of PETG, plus supports. For the main body, support from the bed only and keep it off the rim, where the magnet pockets are.
 
-In the all plates file, the nut masks are on plate 1. Print them first, because the main body needs 14 of them at its second pause.
+In the all plates file, the print helpers are on plate 1. Print them first, because the main body needs 14 of them at its second pause. There are 42 on the plate, so the 26 for the stand are covered too, with 2 spare.
 
 ### Stand
 
@@ -62,7 +62,7 @@ Most of the nuts and all of the magnets end up inside the plastic. The print sto
 | Part | Pause at | What to do |
 | :--- | :---: | :--- |
 | Main_Body | **5.4 mm** | Drop in 30 magnets, 4 x 4 mm |
-| Main_Body | **45.2 mm** | Drop in 14 M3 nuts, with an `M3_Nut_Mask` on top of each |
+| Main_Body | **45.2 mm** | Drop in 14 M3 nuts, with a `Print_Helper_M3_Nut` on top of each |
 | Filter_Cover | **2.6 mm** | Drop in 30 magnets, 4 x 1.5 mm |
 | Electronics_Housing | **46.0 mm** | Colour the spot under the signature with a black marker. It shows through the letters |
 | Stand_Base | **23.2 mm** | Drop in 20 M3 nuts, with a `Print_Helper_M3_Nut` on top of each |
@@ -71,7 +71,7 @@ Most of the nuts and all of the magnets end up inside the plastic. The print sto
 
 These heights are for 0.2 mm layers, and each one is the first layer printed **after** the pause. In Bambu Studio, slice the part, drag the layer slider to that height, right-click the **+** and choose **Add Pause**.
 
-- **Print the discs first.** You need them during the pauses. Dab each print helper with a little B7000 glue just before you seat it.
+- **Print the helper discs first.** You need them during the pauses. Dab each one with a little B7000 glue just before you seat it.
 - **Lay everything out before you start**, so the print doesn't cool down while it waits.
 - **Nothing may stick out.** Anything above the last printed layer will hit the nozzle.
 
