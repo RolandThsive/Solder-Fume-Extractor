@@ -8,7 +8,7 @@ From the files in this folder to a finished extractor on its stand: what to prin
 
 ## What to print
 
-The extractor was printed in PETG on a Bambu Lab A1 mini, with 0.2 mm layers and a 0.4 mm nozzle. The big parts of the stand were printed on a Bambu Lab A2L.
+The extractor was printed in PETG on a Bambu Lab A1 mini. The stand is PLA, and its big parts were printed on a Bambu Lab A2L. Everything uses 0.2 mm layers and a 0.4 mm nozzle.
 
 **Bambu Studio:** these projects already have the settings, supports and pauses. Open them as a project. If you only import the geometry, all of that is gone.
 
@@ -39,28 +39,30 @@ In both all plates files, the print helpers are on plate 1. Print them first, be
 
 | Part | Qty | Size on the bed | Walls, infill | Supports | Weight | Files |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Stand_Base | 1 | 240 x 120 x 25 mm | 3, 100 % | No | 208 g | [STL](Stand/Stand_Base.stl) · [3MF](../3MF%20Files/Stand/Stand_Base.3mf) |
-| Stand_Bottom_Plate | 1 | 240 x 120 x 2.4 mm | 3, 100 % | No | 86 g | [STL](Stand/Stand_Bottom_Plate.stl) · [3MF](../3MF%20Files/Stand/Stand_Bottom_Plate.3mf) |
-| U_Bracket | 1 | 195 x 181 x 40 mm | 3, 100 % | No | 258 g | [STL](Stand/U_Bracket.stl) · [3MF](../3MF%20Files/Stand/U_Bracket.3mf) |
-| Bearing_Holder | 1 | 100 x 100 x 40 mm | 3, 100 % | No | 284 g | [STL](Stand/Bearing_Holder.stl) · [3MF](../3MF%20Files/Stand/Bearing_Holder.3mf) |
-| Bearing_Holder_Cover_Ring | 1 | 110 x 110 x 6 mm | 3, 100 % | No | 13 g | [STL](Stand/Bearing_Holder_Cover_Ring.stl) · [3MF](../3MF%20Files/Stand/Bearing_Holder_Cover_Ring.3mf) |
+| Stand_Base | 1 | 240 x 120 x 25 mm | 4, 100 % | No | 201 g | [STL](Stand/Stand_Base.stl) · [3MF](../3MF%20Files/Stand/Stand_Base.3mf) |
+| Stand_Bottom_Plate | 1 | 240 x 120 x 2.4 mm | 3, 100 % | No | 84 g | [STL](Stand/Stand_Bottom_Plate.stl) · [3MF](../3MF%20Files/Stand/Stand_Bottom_Plate.3mf) |
+| U_Bracket | 1 | 195 x 181 x 40 mm | 3, 100 % | Yes, tree | 250 g | [STL](Stand/U_Bracket.stl) · [3MF](../3MF%20Files/Stand/U_Bracket.3mf) |
+| Bearing_Holder | 1 | 100 x 100 x 40 mm | 5, 100 % | No | 275 g | [STL](Stand/Bearing_Holder.stl) · [3MF](../3MF%20Files/Stand/Bearing_Holder.3mf) |
+| Bearing_Holder_Cover_Ring | 1 | 110 x 110 x 6 mm | 3, 100 % | No | 12 g | [STL](Stand/Bearing_Holder_Cover_Ring.stl) · [3MF](../3MF%20Files/Stand/Bearing_Holder_Cover_Ring.3mf) |
 | Bearing_Shaft | 1 | 33 x 33 x 16 mm | 3, 100 % | No | 11 g | [STL](Stand/Bearing_Shaft.stl) · [3MF](../3MF%20Files/Stand/Bearing_Shaft.3mf) |
 | Bearing_Stopper | 1 | 33 x 33 x 4 mm | 3, 100 % | No | 4 g | [STL](Stand/Bearing_Stopper.stl) · [3MF](../3MF%20Files/Stand/Bearing_Stopper.3mf) |
-| Bearing_Top_Plate | 1 | 80 x 80 x 3 mm | 3, 100 % | No | 14 g | [STL](Stand/Bearing_Top_Plate.stl) · [3MF](../3MF%20Files/Stand/Bearing_Top_Plate.3mf) |
+| Bearing_Top_Plate | 1 | 80 x 80 x 3 mm | 3, 100 % | No | 13 g | [STL](Stand/Bearing_Top_Plate.stl) · [3MF](../3MF%20Files/Stand/Bearing_Top_Plate.3mf) |
 | Side_Knob | 2 | 35 x 35 x 20 mm | 3, 100 % | No | 19 g each | [STL](Stand/Side_Knob.stl) · [3MF](../3MF%20Files/Stand/Side_Knob.3mf) |
 | Print_Helper_M3_Nut | 26 | 10 x 10 x 0.2 mm | one layer | No | | [STL](Stand/Print_Helper_M3_Nut.stl) · [3MF](../3MF%20Files/Stand/Print_Helper_M3_Nut.3mf) |
 | Print_Helper_M4_Nut | 5 | 12 x 12 x 0.2 mm | one layer | No | | [STL](Stand/Print_Helper_M4_Nut.stl) · [3MF](../3MF%20Files/Stand/Print_Helper_M4_Nut.3mf) |
 
-That's about 920 g of PETG. The U bracket and the cover ring have their own plates, so you can print them in another colour.
+That's about 890 g of PLA, plus brims and supports. The U bracket and the cover ring have their own plates, so you can print them in another colour.
 
 In the all plates file, plate 1 has the stand's own print helpers, for the M3 and the M4 nuts. If you already printed the extractor's 42, you only need the 5 for the M4 nuts.
 
 > [!IMPORTANT]
 > - `Stand_Base`, `Stand_Bottom_Plate` and `U_Bracket` are too big for a 180 mm bed like the A1 mini's. They were printed on an A2L, and they also fit on a 256 mm bed, such as the Bambu Lab A1 or P1S.
-> - Print the `Bearing_Holder` with a **25 mm outer brim**, which is already set in the 3MF files. It then takes up 150 x 150 mm on the bed. If its edge still warps a little, the `Bearing_Holder_Cover_Ring` hides it.
+> - Print the `U_Bracket` with a **25 mm outer brim** and **tree supports** at 45°, which hold up the round ends of its arms. It then takes up about 240 x 210 mm on the bed.
+> - Print the `Bearing_Holder` with a **35 mm outer brim**. It then takes up 170 x 170 mm on the bed. If its edge still warps a little, the `Bearing_Holder_Cover_Ring` hides it.
+> - The brims and supports are already set in the 3MF files.
 
 > [!NOTE]
-> The stand's 3MF files use the extractor's settings. The stand is still being tested, so small changes are possible.
+> The stand is still being tested, so small changes are possible.
 
 ---
 

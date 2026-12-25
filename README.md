@@ -191,7 +191,7 @@ All screws and nuts are stainless steel 304.
 
 ## Printing & Assembly
 
-The parts print in PETG with 0.2 mm layers. The settings, every pause and the build itself, step by step, are in **[Printing and Assembly](CAD/STL%20Files/README.md)**. There are also Bambu Studio projects with all plates in one file: the extractor for the [A1 mini](CAD/3MF%20Files/Solder%20Fume%20Extractor/SolderFumeExtractor_AllPlates_a1mini.3mf) or the [A2L](CAD/3MF%20Files/Solder%20Fume%20Extractor/SolderFumeExtractor_AllPlates_a2l.3mf), and the stand for the [A2L](CAD/3MF%20Files/Stand/SolderFumeExtractor_Stand_AllPlates_a2l.3mf).
+The extractor prints in PETG and the stand in PLA, both with 0.2 mm layers. The settings, every pause and the build itself, step by step, are in **[Printing and Assembly](CAD/STL%20Files/README.md)**. There are also Bambu Studio projects with all plates in one file: the extractor for the [A1 mini](CAD/3MF%20Files/Solder%20Fume%20Extractor/SolderFumeExtractor_AllPlates_a1mini.3mf) or the [A2L](CAD/3MF%20Files/Solder%20Fume%20Extractor/SolderFumeExtractor_AllPlates_a2l.3mf), and the stand for the [A2L](CAD/3MF%20Files/Stand/SolderFumeExtractor_Stand_AllPlates_a2l.3mf).
 
 ---
 
