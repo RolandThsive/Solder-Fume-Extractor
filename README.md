@@ -14,7 +14,7 @@
 
 ![ESP32](https://img.shields.io/badge/MCU-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Firmware-Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![Blender](https://img.shields.io/badge/CAD-Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
+![Blender and Onshape](https://img.shields.io/badge/CAD-Blender%20%2B%20Onshape-F5792A?style=flat-square&logo=blender&logoColor=white)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg?style=flat-square)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 </div>
