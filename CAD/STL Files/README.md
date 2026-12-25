@@ -39,7 +39,7 @@ In both all plates files, the print helpers are on plate 1. Print them first, be
 
 | Part | Qty | Size on the bed | Walls, infill | Supports | Weight | Files |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Stand_Base | 1 | 240 x 120 x 25 mm | 4, 100 % | No | 201 g | [STL](Stand/Stand_Base.stl) · [3MF](../3MF%20Files/Stand/Stand_Base.3mf) |
+| Stand_Base | 1 | 240 x 120 x 25 mm | 4, 100 % | No | 212 g | [STL](Stand/Stand_Base.stl) · [3MF](../3MF%20Files/Stand/Stand_Base.3mf) |
 | Stand_Bottom_Plate | 1 | 240 x 120 x 2.4 mm | 3, 100 % | No | 84 g | [STL](Stand/Stand_Bottom_Plate.stl) · [3MF](../3MF%20Files/Stand/Stand_Bottom_Plate.3mf) |
 | U_Bracket | 1 | 195 x 181 x 40 mm | 3, 100 % | Yes, tree | 250 g | [STL](Stand/U_Bracket.stl) · [3MF](../3MF%20Files/Stand/U_Bracket.3mf) |
 | Bearing_Holder | 1 | 100 x 100 x 40 mm | 5, 100 % | No | 275 g | [STL](Stand/Bearing_Holder.stl) · [3MF](../3MF%20Files/Stand/Bearing_Holder.3mf) |
@@ -51,12 +51,13 @@ In both all plates files, the print helpers are on plate 1. Print them first, be
 | Print_Helper_M3_Nut | 26 | 10 x 10 x 0.2 mm | one layer | No | | [STL](Stand/Print_Helper_M3_Nut.stl) · [3MF](../3MF%20Files/Stand/Print_Helper_M3_Nut.3mf) |
 | Print_Helper_M4_Nut | 5 | 12 x 12 x 0.2 mm | one layer | No | | [STL](Stand/Print_Helper_M4_Nut.stl) · [3MF](../3MF%20Files/Stand/Print_Helper_M4_Nut.3mf) |
 
-That's about 890 g of PLA, plus brims and supports. The U bracket and the cover ring have their own plates, so you can print them in another colour.
+That's about 900 g of PLA, plus brims and supports. The U bracket and the cover ring have their own plates, so you can print them in another colour.
 
 In the all plates file, plate 1 has the stand's own print helpers, for the M3 and the M4 nuts. If you already printed the extractor's 42, you only need the 5 for the M4 nuts.
 
 > [!IMPORTANT]
-> - `Stand_Base`, `Stand_Bottom_Plate` and `U_Bracket` are too big for a 180 mm bed like the A1 mini's. They were printed on an A2L, and they also fit on a 256 mm bed, such as the Bambu Lab A1 or P1S.
+> - `Stand_Base`, `Stand_Bottom_Plate` and `U_Bracket` are too big for a 180 mm bed like the A1 mini's. They were printed on an A2L. The plate and the bracket also fit on a 256 mm bed, such as the Bambu Lab A1 or P1S. The base fits there too, but only with a brim of 7 mm or less.
+> - Print the `Stand_Base` with a **30 mm outer brim**. It then takes up 300 x 180 mm on the bed.
 > - Print the `U_Bracket` with a **25 mm outer brim** and **tree supports** at 45°, which hold up the round ends of its arms. It then takes up about 240 x 210 mm on the bed.
 > - Print the `Bearing_Holder` with a **35 mm outer brim**. It then takes up 170 x 170 mm on the bed. If its edge still warps a little, the `Bearing_Holder_Cover_Ring` hides it.
 > - The brims and supports are already set in the 3MF files.
@@ -95,7 +96,7 @@ These heights are for 0.2 mm layers, and each one is the first layer printed **a
 
 ## Putting it together
 
-You need 2, 2.5 and 3 mm Allen keys, a soldering iron for the electronics, 3M double-sided tape or nano tape for the two circuit boards, super glue for the two M8 washers, and B7000 glue for the cover ring.
+You need 2, 2.5 and 3 mm Allen keys, a soldering iron for the electronics, 3M double-sided tape or nano tape for the two circuit boards, super glue for the two M8 washers, plenty of B7000 glue for the base's screws and the cover ring, and cement for the base.
 
 ### 1. Electronics housing
 
@@ -118,15 +119,19 @@ You need 2, 2.5 and 3 mm Allen keys, a soldering iron for the electronics, 3M do
 
 ### 3. Stand
 
-1. Bolt the bearing holder to the base with five **M4 x 20** Allen screws, from underneath.
+1. Bolt the bearing holder to the base with five **M4 x 20** Allen screws, from underneath, with an **M4 washer** under each head. Before you tighten them, put lots of **B7000** around every screw, so that it bulges out between the head, the washer and the base. This makes the holes watertight, so you can pour cement into the base.
 2. Drop the cover ring over the bearing holder, bevel up, and glue it to the base with a little **B7000**. Do it now, because later it won't fit over the U bracket.
-3. Close the base with the bottom plate and twenty **M3 x 8** countersunk screws.
+3. Close the base with the bottom plate and twenty **M3 x 8** countersunk screws. The cement goes in before this.
 4. Build the swivel as one stack, **before** it goes into the holder. Press four **M3 nuts** into the stopper, then stack from top to bottom: U bracket, shaft (wide end up), top plate (countersinks up), bearing, stopper (nuts down). Tighten the four **M3 x 25** Allen screws through the bracket. The top plate stays loose for now.
 5. Lower the bearing into the holder and screw down the top plate with six **M3 x 8** countersunk screws. Turn the bracket to get at each one.
 
+| M4 screws and washers in | B7000 around every screw |
+| :---: | :---: |
+| <a href="../../Pictures/Real%20Pictures/Stand/Base_M4_Screws_with_Washers.jpg"><img src="../../Pictures/Real%20Pictures/Stand/Gallery/Base_M4_Screws_with_Washers.jpg" width="400" alt="The yellow base from underneath, with the five M4 screws and their washers in place, not tightened yet"/></a> | <a href="../../Pictures/Real%20Pictures/Stand/Base_M4_Screws_with_B7000_Glue.jpg"><img src="../../Pictures/Real%20Pictures/Stand/Gallery/Base_M4_Screws_with_B7000_Glue.jpg" width="400" alt="The same five screws with a thick bulge of clear B7000 glue around each one"/></a> |
+
 | Base to bearing holder | Swivel joint | Top plate |
 | :---: | :---: | :---: |
-| <img src="../../Pictures/Hardware%20CrossSections/Base_to_Bearing_Holder_Bolt.png" width="290" alt="Cut through a base screw and its embedded lock nut"/> | <img src="../../Pictures/Hardware%20CrossSections/Swivel_Joint.png" width="290" alt="Cut through the middle of the stand: bracket, shaft, top plate, bearing, stopper and cover ring"/> | <img src="../../Pictures/Hardware%20CrossSections/Bearing_Top_Plate_Screw.png" width="290" alt="Cut through a top plate screw and its embedded nut"/> |
+| <img src="../../Pictures/Hardware%20CrossSections/Base_to_Bearing_Holder_Bolt.png" width="290" alt="Cut through a base screw with its washer and embedded lock nut"/> | <img src="../../Pictures/Hardware%20CrossSections/Swivel_Joint.png" width="290" alt="Cut through the middle of the stand: bracket, shaft, top plate, bearing, stopper and cover ring"/> | <img src="../../Pictures/Hardware%20CrossSections/Bearing_Top_Plate_Screw.png" width="290" alt="Cut through a top plate screw and its embedded nut"/> |
 
 > [!IMPORTANT]
 > The stopper sits below the bearing. Once the bearing is in the holder, you can't reach it any more, so do step 4 before step 5.

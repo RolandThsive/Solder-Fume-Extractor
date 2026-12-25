@@ -73,6 +73,10 @@ An **Arctic P14 Pro** PWM fan pulls fumes through a **carbon filter**. Fan speed
 
 **The real thing**
 
+| Finished, on its stand | Bottom plate on, 20 screws in |
+| :---: | :---: |
+| <a href="Pictures/Real%20Pictures/Stand/Finished_Extractor_on_Stand.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Finished_Extractor_on_Stand.jpg" alt="The finished solder fume extractor on its stand: white extractor and bearing holder, yellow U bracket and base, black cover ring" width="403"/></a> | <a href="Pictures/Real%20Pictures/Stand/Bottom_Plate_with_Screws.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Bottom_Plate_with_Screws.jpg" alt="The stand upside down, with the black bottom plate on and all 20 countersunk screws in it" width="403"/></a> |
+
 | On the bracket and swivel | Base at the pause, nuts in | Base on, bottom plate next |
 | :---: | :---: | :---: |
 | <a href="Pictures/Real%20Pictures/Stand/Extractor_on_Bracket_and_Swivel.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Extractor_on_Bracket_and_Swivel.jpg" alt="The extractor in the yellow U bracket, on the white bearing holder with its black cover ring" width="260"/></a> | <a href="Pictures/Real%20Pictures/Stand/Stand_Base_Nuts_at_Print_Pause.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Stand_Base_Nuts_at_Print_Pause.jpg" alt="The stand base on the print bed, with the M3 nuts in their open pockets" width="260"/></a> | <a href="Pictures/Real%20Pictures/Stand/Stand_Base_and_Bottom_Plate.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Stand_Base_and_Bottom_Plate.jpg" alt="The stand upside down with the base screwed on, and the black bottom plate and its screws next to it" width="260"/></a> |
@@ -169,6 +173,7 @@ All screws and nuts are stainless steel 304.
 | M4 lock nut | | 5 | **5** | Bearing holder |
 | M8 nut | 2 | | **2** | Main body, one per side, for the side knob bolts |
 | M8 washer | 2 | | **2** | Super-glued to the sides, protects the plastic |
+| M4 washer | | 5 | **5** | Under the heads of the M4 x 20 screws |
 | 6005 ball bearing, 25 x 47 x 12 mm | | 1 | **1** | Bearing holder |
 | Neodymium magnet, 4 x 4 mm | 30 | | **30** | Main body |
 | Neodymium magnet, 4 x 1.5 mm | 30 | | **30** | Filter cover |
