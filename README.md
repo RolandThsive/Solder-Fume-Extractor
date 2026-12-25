@@ -153,7 +153,7 @@ All screws and nuts are stainless steel 304.
 | **1x** | Arctic P14 Pro PWM fan | [Arctic](https://www.arctic.de/en/P14-Pro/ACFAN00313A) |
 | **1x** | Carbon filter, 130 x 130 x 10 mm | |
 | **1x** | Seeed Studio XIAO ESP32C3 board | [Seeed Studio](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html) |
-| **1x** | Buck converter, 12 V to 5 V, for the XIAO | |
+| **1x** | Buck converter, 12 V to 5 V, for the XIAO *(SparkFun BabyBuck 5 V, COM-21256, with the AP63357 chip)* | [Datasheet](Electronics%20and%20Program/Buck%20Converter%20SparkFun%20BabyBuck%205V/Datasheet%20AP63357.pdf) · [All files](Electronics%20and%20Program/Buck%20Converter%20SparkFun%20BabyBuck%205V) |
 | **1x** | Multi-turn precision potentiometer *(Bourns 3590S-2-102L, 1 kΩ)* | [Datasheet](Documentations/Potentiometer%203590S-2-102L.pdf) |
 | **1x** | Power switch, ON-OFF-ON toggle *(RS PRO 206-6998, Distrelec 304-18-536; a plain ON-OFF one works too)* | [Datasheet](Documentations/Power%20Switch%20RS%20PRO%20206-6998.pdf) |
 | **1x** | DC barrel jack, 5.5 x 2.5 mm | [Drawing](Documentations/dc_jack_5d5_2d5.jpg) |
@@ -172,14 +172,14 @@ The parts print in PETG with 0.2 mm layers. The settings, every pause and the bu
 
 The insides are deliberately simple: a fan, a dial and a switch around a XIAO ESP32C3, all running from one 12 V adapter.
 
-**[Electronics and Programming](Program/README.md)** has the wiring diagram, the parts, how to load the sketch, and what to check if something doesn't work.
+**[Electronics and Program](Electronics%20and%20Program/README.md)** has the wiring diagram, the parts, where the boards go, how to load the sketch, and what to check if something doesn't work.
 
 | Signal | XIAO pin | In the sketch | Notes |
 | :--- | :---: | :---: | :--- |
 | Fan PWM | `D5` | `GPIO 7` | 25 kHz, 8-bit resolution |
 | Potentiometer wiper | `D0` | `GPIO 2` | 12-bit ADC, 11 dB attenuation |
 
-The sketch lives in [`Program/Solder_Fume_Extractor_Speed_Controller/`](Program/Solder_Fume_Extractor_Speed_Controller). It maps the pot reading to a fan duty cycle between **6 % and 100 %**, updating every 100 ms.
+The sketch lives in [`Electronics and Program/Solder_Fume_Extractor_Speed_Controller/`](Electronics%20and%20Program/Solder_Fume_Extractor_Speed_Controller). It maps the pot reading to a fan duty cycle between **6 % and 100 %**, updating every 100 ms.
 
 > [!IMPORTANT]
 > The sketch uses the `ledcAttach()` API, so it needs **Arduino-ESP32 core 3.x** or newer.
@@ -211,9 +211,11 @@ Solder-Fume-Extractor/
 │   ├── Real Pictures/                 # Photos: Solder Fume Extractor/, Stand/
 │   └── Legacy Stuff/                  # Older renders
 ├── Documentations/                    # Datasheets for the potentiometer and the switch, DC jack drawing
-├── Program/
-│   ├── README.md                      # Electronics and programming: parts, wiring, loading the sketch
+├── Electronics and Program/
+│   ├── README.md                      # Parts, wiring, where the boards go, loading the sketch
 │   ├── Wiring_Diagram.png
+│   ├── Boards_in_Housing.png
+│   ├── Buck Converter SparkFun BabyBuck 5V/      # Datasheet, schematic, dimensions, KiCad project
 │   └── Solder_Fume_Extractor_Speed_Controller/   # Arduino sketch
 ├── LICENSE
 └── README.md
@@ -232,6 +234,8 @@ Solder-Fume-Extractor/
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-shield]][cc-by-nc-sa]
 
 This work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License][cc-by-nc-sa].
+
+The SparkFun BabyBuck files in `Electronics and Program/` keep SparkFun's own license, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-image]][cc-by-nc-sa]
 

@@ -2,7 +2,7 @@
 
 From the files in this folder to a finished extractor on its stand: what to print, where to pause, and how it all goes together.
 
-[Back to the main README](../../README.md) · [Parts and hardware list](../../README.md#bill-of-materials-bom) · [Electronics and programming](../../Program/README.md)
+[Back to the main README](../../README.md) · [Parts and hardware list](../../README.md#bill-of-materials-bom) · [Electronics and Program](../../Electronics%20and%20Program/README.md)
 
 ---
 
@@ -93,12 +93,13 @@ These heights are for 0.2 mm layers, and each one is the first layer printed **a
 
 ## Putting it together
 
-You need 2, 2.5 and 3 mm Allen keys, a soldering iron for the electronics, super glue for the two M8 washers, and B7000 glue for the cover ring.
+You need 2, 2.5 and 3 mm Allen keys, a soldering iron for the electronics, 3M double-sided tape or nano tape for the two circuit boards, super glue for the two M8 washers, and B7000 glue for the cover ring.
 
 ### 1. Electronics housing
 
 1. Fit the dial, switch, LED and DC jack, tighten their nuts, and push the knob onto the dial.
-2. Wire everything as shown in [Electronics and programming](../../Program/README.md), and test it before you close it up.
+2. Wire everything as shown in [Electronics and Program](../../Electronics%20and%20Program/README.md), and test it before you close it up.
+3. Stick the XIAO and the BabyBuck to the housing wall with 3M double-sided tape or nano tape. The [picture](../../Electronics%20and%20Program/README.md#where-the-boards-go) shows where.
 
 ### 2. Extractor
 

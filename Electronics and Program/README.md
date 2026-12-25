@@ -1,4 +1,4 @@
-# Electronics and Programming
+# Electronics and Program
 
 Turn the dial, and a small ESP32 board sets the fan speed. That's all the electronics do, so the circuit is about as simple as it gets. This page covers the parts, the wiring and how to load the sketch.
 
@@ -20,42 +20,54 @@ Turn the dial, and a small ESP32 board sets the fan speed. That's all the electr
 | :---: | :--- | :--- | :---: |
 | 1 | Arctic P14 Pro fan | 140 mm, 12 V, 4-pin PWM, draws up to 0.35 A | [Arctic](https://www.arctic.de/en/P14-Pro/ACFAN00313A) |
 | 1 | Seeed Studio XIAO ESP32C3 | Reads the dial and controls the fan | [Seeed Studio](https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html) |
-| 1 | Buck converter, 12 V to 5 V | Powers the XIAO | |
+| 1 | SparkFun BabyBuck 5 V | Buck converter, turns the 12 V into 5 V for the XIAO. SparkFun COM-21256, with the AP63357 chip | [Datasheet](Buck%20Converter%20SparkFun%20BabyBuck%205V/Datasheet%20AP63357.pdf) · [All files](Buck%20Converter%20SparkFun%20BabyBuck%205V) |
 | 1 | Bourns 3590S-2-102L potentiometer | The speed dial: 10 turns, 1 kΩ | [Datasheet](../Documentations/Potentiometer%203590S-2-102L.pdf) |
 | 1 | Toggle switch, ON-OFF-ON | RS PRO 206-6998 (Distrelec 304-18-536), with screw terminals. A plain ON-OFF switch works too | [Datasheet](../Documentations/Power%20Switch%20RS%20PRO%20206-6998.pdf) |
 | 1 | DC jack, panel mount | 5.5 x 2.5 mm | [Drawing](../Documentations/dc_jack_5d5_2d5.jpg) |
 | 1 | Panel LED, 12 mm, yellow | The 10-24 V kind, so it needs no resistor | |
 | 1 | 12 V DC adapter | 1 A or more, 5.5 x 2.5 mm plug, centre positive | |
 
-You'll also need some hook-up wire, a soldering iron and a multimeter.
+You'll also need some hook-up wire, a soldering iron, a multimeter, and 3M double-sided tape or nano tape.
 
 ---
 
 ## Wiring
 
-<img src="Wiring_Diagram.png" alt="Wiring diagram. The DC jack feeds the power switch. After the switch, 12 V goes to the LED, the buck converter and the fan. The buck converter gives the XIAO ESP32C3 5 V. The speed dial connects to 3V3, D0 and GND, and D5 goes to the fan's PWM pin." width="100%"/>
+<img src="Wiring_Diagram.png" alt="Wiring diagram. The DC jack feeds the power switch. After the switch, 12 V goes to the LED, the VIN pin of the BabyBuck and the fan. The BabyBuck gives the XIAO ESP32C3 5 V. The speed dial connects to 3V3, D0 and GND, and D5 goes to the fan's PWM pin." width="100%"/>
 
 | From | To |
 | :--- | :--- |
 | DC jack + | Switch, middle terminal |
-| Switch, one of the outer terminals | Fan pin 2 (+12 V), LED +, buck IN+ |
-| DC jack – | Fan pin 1 (GND), LED –, buck IN–, dial terminal 1 |
-| Buck OUT+ | XIAO `5V` |
-| Buck OUT– | XIAO `GND` |
+| Switch, one of the outer terminals | Fan pin 2 (+12 V), LED +, BabyBuck `VIN` |
+| DC jack – | Fan pin 1 (GND), LED –, BabyBuck `GND`, dial terminal 1 |
+| BabyBuck `5V` | XIAO `5V` |
+| BabyBuck `GND` | XIAO `GND` |
 | XIAO `3V3` | Dial terminal 3 |
 | XIAO `D0` (GPIO 2) | Dial terminal 2, the wiper |
 | XIAO `D5` (GPIO 7) | Fan pin 4 (PWM) |
 
 - **Dial:** terminal 2 is at the back, 1 is in the middle and 3 is closest to the shaft.
+- **BabyBuck:** the pin names are only printed on its back. Seen from the top, with the pins on the right and the big grey coil at the bottom, they are `EN`, `VIN`, `GND` and `5V`, from top to bottom. Leave `EN` unconnected.
 - **Fan pin 3** reports the fan's speed. The sketch doesn't use it, so leave it unconnected.
 
 > [!WARNING]
-> - Set the buck converter to 5 V with a multimeter **before** you connect the XIAO. 12 V would destroy it.
+> - Check the BabyBuck's 5 V with a multimeter **before** you connect the XIAO. With `VIN` and `5V` swapped, the XIAO would get 12 V, and that would destroy it.
 > - Wire the dial to `3V3`, never to 5 V. The XIAO's pins can't take more than 3.3 V.
 > - Check which jack terminal is + before you solder.
 
 > [!NOTE]
-> Unplug the 12 V adapter before you connect USB, so the buck converter and your computer don't both feed the `5V` pin. [Seeed's guide](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/) also asks for a diode between an outside 5 V supply and that pin, with its cathode (the striped end) towards the XIAO.
+> Unplug the 12 V adapter before you connect USB, so the BabyBuck and your computer don't both feed the `5V` pin. [Seeed's guide](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/) also asks for a diode between an outside 5 V supply and that pin, with its cathode (the striped end) towards the XIAO.
+
+---
+
+## Where the boards go
+
+Both boards fit at the LED end of the electronics housing, flat against the walls.
+
+<img src="Boards_in_Housing.png" alt="The electronics housing, open and seen from above, with the DC jack, LED, switch and dial inside. The SparkFun BabyBuck, 15.9 x 13.2 mm, sits on the end wall next to the LED. The XIAO ESP32C3, 21 x 17.8 mm, sits on the long wall opposite the DC jack." width="100%"/>
+
+> [!TIP]
+> 3M double-sided tape or nano tape works well for sticking both circuits to the wall. Solder the wires first, because the tape covers the pin names on the back of the BabyBuck.
 
 ---
 
