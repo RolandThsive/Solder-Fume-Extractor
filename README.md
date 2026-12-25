@@ -47,12 +47,19 @@ An **Arctic P14 Pro** PWM fan pulls fumes through a **carbon filter**. Fan speed
 
 <div align="center">
 
-| The real thing |  |  |
+### Solder fume extractor
+
+**The real thing**
+
+| Front | Filter cover off | Fan, filter taken out |
 | :---: | :---: | :---: |
 | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Front.jpg" width="260"/> | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Magnetic_Filter_Cover_Off.png" width="260"/> | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Fan_with_Filter_Removed.png" width="260"/> |
+
+| Controls and DC plug | Back | Inside the housing |
+| :---: | :---: | :---: |
 | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Controls_and_DC_Plug.png" width="260"/> | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Back.png" width="260"/> | <img src="Pictures/Real%20Pictures/Solder%20Fume%20Extractor/Electronics_Housing_Inside.jpg" width="260"/> |
 
-### Solder fume extractor
+**In CAD**
 
 | With hardware | Without hardware | Electronics panel |
 | :---: | :---: | :---: |
@@ -63,6 +70,26 @@ An **Arctic P14 Pro** PWM fan pulls fumes through a **carbon filter**. Fan speed
 | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Solder%20Fume%20Extractor/Main_Body_with_Nuts_and_Magnets.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Solder%20Fume%20Extractor/Filter_Cover_with_Magnets.png" width="260"/> | <img src="Pictures/With%20Hardware/Assemblies/Sub-Sub-Assemblies/Solder%20Fume%20Extractor/Back_Plate_with_Screws.png" width="260"/> |
 
 ### Stand
+
+**The real thing**
+
+| On the bracket and swivel | Base at the pause, nuts in | Base on, bottom plate next |
+| :---: | :---: | :---: |
+| <a href="Pictures/Real%20Pictures/Stand/Extractor_on_Bracket_and_Swivel.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Extractor_on_Bracket_and_Swivel.jpg" alt="The extractor in the yellow U bracket, on the white bearing holder with its black cover ring" width="260"/></a> | <a href="Pictures/Real%20Pictures/Stand/Stand_Base_Nuts_at_Print_Pause.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Stand_Base_Nuts_at_Print_Pause.jpg" alt="The stand base on the print bed, with the M3 nuts in their open pockets" width="260"/></a> | <a href="Pictures/Real%20Pictures/Stand/Stand_Base_and_Bottom_Plate.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Stand_Base_and_Bottom_Plate.jpg" alt="The stand upside down with the base screwed on, and the black bottom plate and its screws next to it" width="260"/></a> |
+
+| Side knobs and swivel parts, before assembly |
+| :---: |
+| <a href="Pictures/Real%20Pictures/Stand/Swivel_and_Knob_Parts.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Swivel_and_Knob_Parts.jpg" alt="From left to right: two side knobs with M8 bolts, bearing stopper, bearing shaft with four screws, bearing top plate with its screws, 6005 bearing and bearing holder" width="834"/></a> |
+
+| Holder, bearing, cover ring | Bearing shaft and stopper | 6005 bearing |
+| :---: | :---: | :---: |
+| <a href="Pictures/Real%20Pictures/Stand/Bearing_Holder_with_Bearing_and_Cover_Ring.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Bearing_Holder_with_Bearing_and_Cover_Ring.jpg" alt="The bearing going into the bearing holder, with the black cover ring around the bottom edge" width="260"/></a> | <a href="Pictures/Real%20Pictures/Stand/Bearing_Shaft_and_Stopper.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Bearing_Shaft_and_Stopper.jpg" alt="The bearing shaft with its four screws and the bearing stopper with its four nuts, in one hand" width="260"/></a> | <a href="Pictures/Real%20Pictures/Stand/Bearing_6005.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Bearing_6005.jpg" alt="The 6005 ball bearing, held up close" width="260"/></a> |
+
+| U bracket | Side knobs with M8 bolts | Side knob, up close |
+| :---: | :---: | :---: |
+| <a href="Pictures/Real%20Pictures/Stand/U_Bracket.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/U_Bracket.jpg" alt="The yellow U bracket, held in one hand" width="260"/></a> | <a href="Pictures/Real%20Pictures/Stand/Side_Knobs.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Side_Knobs.jpg" alt="Two side knobs, one showing the hex pocket and one the M8 bolt" width="260"/></a> | <a href="Pictures/Real%20Pictures/Stand/Side_Knob_Close_Up.jpg"><img src="Pictures/Real%20Pictures/Stand/Gallery/Side_Knob_Close_Up.jpg" alt="One side knob with the M8 bolt pointing down" width="260"/></a> |
+
+**In CAD**
 
 | Extractor on the stand | The stand |
 | :---: | :---: |
